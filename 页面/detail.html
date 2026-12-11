@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>斗魂竞技场 · 英雄详情</title>
+<style>
+:root{
+  --bg:#f7f8fa; --card:#fff; --text:#1c1f24; --sub:#5a6270; --faint:#6b7280;
+  --line:#e5e7eb; --accent:#2f6fed; --accent-soft:#eaf1fe;
+  --tier0:#c81e1e; --tier1:#c2410c; --tier2:#b45309; --tier3:#047857; --tier4:#4b5563;
+  --r-silver:#64748b; --r-gold:#b45309; --r-prism:#7c3aed;
+  --up:#c81e1e; --down:#047857;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.6;padding:28px 20px 60px}
+.wrap{max-width:960px;margin:0 auto}
+.nav{display:flex;gap:8px;margin-bottom:18px;font-size:13px}
+.nav a{color:var(--sub);text-decoration:none;padding:5px 12px;border-radius:8px;
+  border:1px solid var(--line);background:var(--card)}
+.nav a:hover{border-color:var(--accent);color:var(--accent)}
+
+.jump{position:relative;margin-bottom:18px}
+.jump input{width:100%;padding:11px 16px;font-size:14px;border:1px solid var(--line);
+  border-radius:10px;background:var(--card);outline:none;font-family:inherit}
+.jump input:focus{border-color:var(--accent)}
+.sugg{position:absolute;z-index:10;left:0;right:0;top:100%;margin-top:4px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px;max-height:280px;overflow:auto;display:none;
+  box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.sugg.on{display:block}
+.sugg a{display:flex;align-items:center;gap:10px;padding:8px 14px;text-decoration:none;color:var(--text);font-size:14px}
+.sugg a:hover{background:var(--accent-soft)}
+.sugg img{width:28px;height:28px;border-radius:50%}
+.sugg small{color:var(--sub);margin-left:6px}
+
+.head{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:18px;display:flex;align-items:center;gap:16px;margin-bottom:14px}
+.head img{width:72px;height:72px;border-radius:50%;flex-shrink:0;background:var(--bg)}
+.head h1{font-size:22px;font-weight:500}
+.head .sub{font-size:13px;color:var(--sub);margin-top:2px}
+.tags{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;padding:1px 8px;border-radius:5px;background:var(--bg);color:var(--sub)}
+.tag.nick{background:var(--accent-soft);color:#1d4ed8}
+.head .right{margin-left:auto;text-align:right;flex-shrink:0}
+.tier{font-size:14px;font-weight:500;padding:3px 12px;border-radius:6px;color:#fff;display:inline-block}
+.tier.t0{background:var(--tier0)}.tier.t1{background:var(--tier1)}.tier.t2{background:var(--tier2)}
+.tier.t3{background:var(--tier3)}.tier.t4{background:var(--tier4)}
+.head .rk{font-size:13px;color:var(--faint);margin-top:6px;font-variant-numeric:tabular-nums}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h2{font-size:14px;font-weight:500;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+.card .src{font-size:11px;padding:1px 7px;border-radius:4px;background:var(--bg);color:var(--sub);font-weight:400}
+.card .note{font-size:12px;color:var(--faint);margin-bottom:10px}
+.kv{display:flex;justify-content:space-between;align-items:baseline;padding:5px 0;font-size:13px;
+  border-top:1px solid var(--line)}
+.kv:first-of-type{border-top:none}
+.kv span{color:var(--sub)}
+.kv b{font-weight:500;font-variant-numeric:tabular-nums}
+
+.sec{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:16px;margin-bottom:14px}
+.sec h2{font-size:14px;font-weight:500;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+.sec .src{font-size:11px;padding:1px 7px;border-radius:4px;background:var(--bg);color:var(--sub);font-weight:400}
+.sec .note{font-size:12px;color:var(--faint);margin-bottom:12px}
+
+.bars{display:flex;flex-direction:column;gap:8px}
+.bar{display:flex;align-items:center;gap:10px;font-size:13px}
+.bar .lb{width:52px;color:var(--sub);flex-shrink:0}
+.bar .track{flex:1;height:8px;border-radius:4px;background:var(--bg);overflow:hidden}
+.bar .fill{height:100%;border-radius:4px;background:var(--accent)}
+.bar .val{width:52px;text-align:right;font-variant-numeric:tabular-nums;flex-shrink:0}
+
+.places{display:flex;gap:6px;margin-top:8px}
+.places .col{flex:1;display:flex;flex-direction:column;align-items:center}
+.places .col .p{font-size:11px;color:var(--sub);font-variant-numeric:tabular-nums;margin-bottom:4px}
+.places .col.top .p{color:var(--tier0);font-weight:500}
+.places .col .area{position:relative;width:100%;height:104px;display:flex;align-items:flex-end}
+.places .col .b{width:100%;background:var(--accent);border-radius:4px 4px 0 0;
+  min-height:2px;flex-shrink:0}
+.places .col.top .b{background:var(--tier0)}
+.places .col .n{font-size:11px;color:var(--faint);margin-top:5px}
+.places .ref{position:absolute;left:0;right:0;border-top:1px dashed rgba(28,31,36,.5);pointer-events:none}
+.refnote{font-size:11px;color:var(--faint);margin-top:8px;display:flex;align-items:center;gap:6px}
+.refnote i{display:inline-block;width:16px;border-top:1px dashed rgba(28,31,36,.5)}
+
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chip{font-size:13px;padding:3px 12px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--sub);cursor:pointer;user-select:none;
+  font-family:inherit;line-height:1.5}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:500}
+.chip .n{opacity:.75;margin-left:4px;font-size:12px}
+.chip.on .n{opacity:.9}
+.chip.r-chip{display:inline-flex;align-items:center;gap:6px}
+.chip.r-chip .dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.chip.r-chip[data-r="0"] .dot{background:var(--r-silver)}
+.chip.r-chip[data-r="1"] .dot{background:var(--r-gold)}
+.chip.r-chip[data-r="2"] .dot{background:var(--r-prism)}
+.chip.r-chip.on .dot{box-shadow:0 0 0 1.5px rgba(255,255,255,.9)}
+.chip.r-chip.on[data-r="0"]{background:var(--r-silver);border-color:var(--r-silver)}
+.chip.r-chip.on[data-r="1"]{background:var(--r-gold);border-color:var(--r-gold)}
+.chip.r-chip.on[data-r="2"]{background:var(--r-prism);border-color:var(--r-prism)}
+
+.augs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.aug{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;gap:10px;align-items:flex-start}
+/* 符文图标是透明底彩色图，必须垫深色底才看得清 */
+.aug img{width:38px;height:38px;border-radius:6px;flex-shrink:0;background:#111}
+.aug .ph{width:38px;height:38px;border-radius:6px;flex-shrink:0;background:var(--bg);
+  border:1px dashed var(--line)}
+.aug .nm{font-size:13px;font-weight:500;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.aug .ds{font-size:12px;color:var(--sub);margin-top:2px;white-space:pre-line}
+.lows{font-size:11px;padding:0 5px;border-radius:4px;background:#fff7ed;color:#9a3412;
+  border:1px solid #fed7aa;margin-left:4px;white-space:nowrap}
+.aug .ps{font-size:12px;color:var(--faint);margin-top:3px;font-variant-numeric:tabular-nums}
+.rar{font-size:11px;padding:0 6px;border-radius:4px;color:#fff;font-weight:500}
+.rar.r0{background:var(--r-silver)}.rar.r1{background:var(--r-gold)}
+.rar.r2,.rar.r4{background:var(--r-prism)}
+
+.its{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.it{border:1px solid var(--line);border-radius:10px;padding:8px 10px;display:flex;gap:8px;align-items:center}
+.it img{width:32px;height:32px;border-radius:5px;flex-shrink:0;background:var(--bg)}
+.it .pic{width:32px;height:32px;border-radius:5px;flex-shrink:0;background:var(--bg);border:1px dashed var(--line)}
+.it .nm{font-size:13px}
+.it .ps{font-size:12px;color:var(--faint);font-variant-numeric:tabular-nums}
+.it .tx{min-width:0;flex:1}
+.it .ds{font-size:11px;color:var(--faint);line-height:1.45;margin-top:3px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+.gearGrp{margin-top:16px}
+.gearGrp .gh{display:flex;align-items:center;gap:7px;font-size:13px;margin-bottom:8px;color:var(--sub)}
+.gearGrp .gh b{color:var(--text);font-weight:600}
+.gearGrp .gh .cnt{color:var(--faint);font-size:12px}
+.gearGrp .dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex-shrink:0}
+.gearGrp .dot.prism{background:linear-gradient(135deg,#7ee0ff,#b48cff)}
+.gearGrp .dot.norm{background:#8a93a6}
+.gearGrp .dot.core{background:#e0c05a}
+.it .wr{color:#7ee0a8}
+/* 技能加点顺序 */
+.skillOrder{display:flex;flex-wrap:wrap;gap:4px}
+.skillOrder .sk{width:26px;height:26px;border-radius:6px;display:grid;place-items:center;font-size:12px;font-weight:600;background:var(--bg);border:1px solid var(--line)}
+.skillOrder .skQ{border-color:#5aa9ff;color:#5aa9ff}
+.skillOrder .skW{border-color:#5ad0a0;color:#5ad0a0}
+.skillOrder .skE{border-color:#e0a45a;color:#e0a45a}
+.skillOrder .skR{border-color:#c08cff;color:#c08cff}
+.skStat{font-size:12px;color:var(--faint);margin-top:6px}
+/* 核心套装 */
+.cores{display:flex;flex-direction:column;gap:6px}
+.core{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.core.low{background:repeating-linear-gradient(135deg,transparent,transparent 6px,rgba(180,83,9,.035) 6px,rgba(180,83,9,.035) 12px)}
+.lowtag{font-size:11px;color:#b45309;background:#fff7ed;border:1px solid #fed7aa;border-radius:4px;padding:0 5px;margin-left:6px;vertical-align:1px}
+.core .cico{display:flex;gap:3px;flex-shrink:0}
+.core .cico img{width:28px;height:28px;border-radius:5px;background:var(--bg)}
+
+.duos{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.duo{border:1px solid var(--line);border-radius:10px;padding:8px 10px;display:flex;gap:8px;align-items:center}
+.duo img{width:32px;height:32px;border-radius:50%;flex-shrink:0;background:var(--bg)}
+.duo .nm{font-size:13px}
+.duo .ps{font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}
+.duo .ps b{color:var(--text);font-weight:500}
+
+.empty{text-align:center;padding:40px 20px;color:var(--sub);font-size:14px}
+.foot{margin-top:20px;font-size:12px;color:var(--faint);line-height:1.8}
+.warn{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:10px;
+  padding:10px 14px;font-size:13px;margin-bottom:14px}
+
+@media (max-width:700px){
+  body{padding:18px 12px 40px}
+  .grid{grid-template-columns:1fr}
+  .head{flex-wrap:wrap}
+  .head .right{margin-left:0;width:100%;text-align:left;
+    border-top:1px solid var(--line);padding-top:10px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="demo.html">英雄强度榜</a>
+    <a href="augments.html">强化符文榜</a>
+  </div>
+
+  <div class="jump">
+    <input id="jump" type="text" placeholder="搜索其他英雄（支持外号、拼音）" autocomplete="off">
+    <div class="sugg" id="sugg"></div>
+  </div>
+
+  <div id="body"><div class="empty">加载中…</div></div>
+  <div class="foot" id="foot"></div>
+</div>
+
+<script>
+let INDEX = [];
+const TIER_LABEL = ['T0','T1','T2','T3','T4'];
+const REGION_CN = { all: '全部', kr: '韩服', euw: '欧服', na: '美服', br: '巴西', tw: '台服' };
+const RARITY_LABEL = { 0: '白银', 1: '黄金', 2: '棱彩', 4: '棱彩' };
+const RARITY_ORDER = [2, 1, 0];
+
+function heroOf(id){ return INDEX.find(h => h.heroId === String(id)); }
+function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+/* ---------- 渲染 ---------- */
+function render(h){
+  const c = h.cn, g = h.global;
+  const parts = [];
+
+  // 头部
+  const nicks = h.nicknames.map(n => `<span class="tag nick">${esc(n)}</span>`).join('');
+  const roles = h.rolesCn.map(r => `<span class="tag">${r}</span>`).join('');
+  parts.push(`<div class="head">
+    <img src="${h.avatar}" alt="${esc(h.name)}" onerror="this.style.visibility='hidden'">
+    <div>
+      <h1>${esc(h.name)}</h1>
+      <div class="sub">${esc(h.title)} · ${esc(h.alias)}</div>
+      <div class="tags">${roles}${nicks}</div>
+    </div>
+    <div class="right">
+      ${c ? `<span class="tier t${c.tier}">${TIER_LABEL[c.tier]}</span>
+             <div class="rk">国服排名 #${c.rank}</div>` : '<div class="rk">国服暂无数据</div>'}
+    </div>
+  </div>`);
+
+  if (!g){
+    parts.push('<div class="warn">该英雄在外服数据源中没有详情页，以下仅展示国服数据。</div>');
+  }
+
+  // 国服 / 外服数据
+  parts.push('<div class="grid">');
+  parts.push(`<div class="card">
+    <h2>国服强度<span class="src">腾讯官方</span></h2>
+    <div class="note">官方口径，梯队共五档</div>
+    ${c ? `
+      <div class="kv"><span>胜率</span><b>${c.winRate}%</b></div>
+      <div class="kv"><span>登场率</span><b>${c.pickRate}%</b></div>
+      <div class="kv"><span>禁用率</span><b>${c.banRate}%</b></div>
+      <div class="kv"><span>梯队</span><b>${TIER_LABEL[c.tier]}</b></div>
+      <div class="kv"><span>排名</span><b>#${c.rank}</b></div>` : '<div class="empty">暂无数据</div>'}
+  </div>`);
+  parts.push(`<div class="card">
+    <h2>外服强度<span class="src">ggez.gg</span></h2>
+    <div class="note">6 队制，与国服胜率口径不同，不可直接比较</div>
+    ${g ? `
+      <div class="kv"><span>前三率</span><b>${g.top3Rate}%</b></div>
+      <div class="kv"><span>第一名率</span><b>${g.firstRate}%</b></div>
+      <div class="kv"><span>平均名次</span><b>${g.avgPlace}</b></div>
+      <div class="kv"><span>场均伤害</span><b>${g.avgDamage.toLocaleString()}</b></div>
+      <div class="kv"><span>场均治疗</span><b>${g.avgHealing.toLocaleString()}</b></div>
+      <div class="kv"><span>样本场次</span><b>${g.games.toLocaleString()}</b></div>` : '<div class="empty">暂无数据</div>'}
+  </div>`);
+  parts.push('</div>');
+
+  // 名次分布 + 各区服前三率
+  if (g || h.regional){
+    parts.push('<div class="grid">');
+    if (g && g.places){
+      const total = g.places.reduce((a, b) => a + b, 0) || 1;
+      const pct = g.places.map(n => n / total * 100);
+      const max = Math.max(...pct) || 1;
+      const AREA = 104;                       // 与 .area 的 CSS 高度一致
+      const refPct = 100 / g.places.length;   // 6 队制理论均值
+      const refBottom = Math.min(AREA, refPct / max * AREA);
+      parts.push(`<div class="card">
+        <h2>名次分布<span class="src">外服</span></h2>
+        <div class="note">共 ${total.toLocaleString()} 场，按最终名次统计</div>
+        <div class="places">${pct.map((p, i) => `
+          <div class="col${i === 0 ? ' top' : ''}">
+            <div class="p">${p.toFixed(1)}%</div>
+            <div class="area">
+              <div class="b" style="height:${Math.max(2, p / max * AREA)}px"></div>
+              <div class="ref" style="bottom:${refBottom}px"></div>
+            </div>
+            <div class="n">第${i + 1}名</div>
+          </div>`).join('')}</div>
+        <div class="refnote"><i></i>虚线为 ${refPct.toFixed(1)}%，即 6 队制下各名次的理论均值</div>
+      </div>`);
+    }
+    if (h.regional){
+      const order = ['all', 'kr', 'euw', 'na', 'br', 'tw'].filter(r => h.regional[r] !== undefined);
+      parts.push(`<div class="card">
+        <h2>各区服前三率<span class="src">外服</span></h2>
+        <div class="note">同一英雄在不同区服表现差异明显</div>
+        <div class="bars">${order.map(r => `
+          <div class="bar">
+            <div class="lb">${REGION_CN[r] || r}</div>
+            <div class="track"><div class="fill" style="width:${Math.min(100, h.regional[r])}%"></div></div>
+            <div class="val">${h.regional[r]}%</div>
+          </div>`).join('')}</div>
+      </div>`);
+    }
+    parts.push('</div>');
+  }
+
+  // 符文
+  if (h.augments && h.augments.length){
+    parts.push(`<div class="sec" id="augSec">
+      <h2>强化符文<span class="src">外服</span></h2>
+      <div class="note">按该英雄的出场占比排序，外服数据未提供符文胜率</div>
+      <div class="chips" id="augFilter"></div>
+      <div class="augs" id="augList"></div>
+    </div>`);
+  }
+
+  // 技能加点顺序：外服 OP.GG，三个数据源里唯一提供
+  if (h.skill && h.skill.order && h.skill.order.length){
+    const sk = h.skill;
+    parts.push(`<div class="sec">
+      <h2>技能加点<span class="src">外服</span></h2>
+      <div class="note">该英雄最常用的升级顺序，按出现频率排序</div>
+      <div class="skillOrder">${sk.order.map(s => `<span class="sk sk${esc(s)}">${esc(s)}</span>`).join('')}</div>
+      <div class="skStat">登场 ${sk.pickRate}% · ${sk.games} 场 · 胜率 ${sk.winRate}%</div>
+    </div>`);
+  }
+
+  // 出装推荐：外服 OP.GG，带胜率与场次；缺 OP.GG 数据时回退 ggez（只有登场率）
+  if (h.items && h.items.length){
+    const cat = window.__ITEM_META__ || {};   // 图标/描述/价格按 id 查公共表
+    const isOg = h.itemSrc === 'opgg';
+    const share = i => isOg ? (i.pickRate || 0) : (i.pickShare || 0);
+    const byShare = (a, b) => share(b) - share(a);
+    const prism = h.items.filter(i => i.grp === 'prismatic' || i.rarity === 'prismatic').sort(byShare);
+    const boots = h.items.filter(i => i.grp === 'boots').sort(byShare);
+    const norm = h.items.filter(i => i.grp !== 'prismatic' && i.grp !== 'boots' && i.rarity !== 'prismatic').sort(byShare);
+    const PS = 12, BS = 4, NS = 12;   // 每英雄 12-60 件，全列会淹掉信息，默认只给靠前的
+    const stat = i => (i.winRate != null)
+      ? `<span>登场 ${i.pickRate}%</span> · ${i.games} 场 · <span class="wr">胜率 ${i.winRate}%</span>`
+      : `出场率 ${i.pickShare}%${i.games ? ` · ${i.games} 场` : ''}`;
+    const card = i => {
+      const m = cat[i.id] || {};
+      const desc = m.desc || '';
+      const price = m.price && m.price !== '0' ? ` · ${esc(m.price)} 金` : '';
+      return `
+        <div class="it">
+          ${m.icon ? `<img src="${m.icon}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : '<span class="pic"></span>'}
+          <div class="tx">
+            <div class="nm">${esc(i.name)}</div>
+            <div class="ps">${stat(i)}${i.winRate != null ? '' : price}</div>
+            ${desc ? `<div class="ds">${esc(desc)}</div>` : ''}
+          </div>
+        </div>`;
+    };
+    const grp = (title, cls, list, cap) => list.length ? `<div class="gearGrp">
+        <div class="gh"><span class="dot ${cls}"></span><b>${title}</b><span class="cnt">共 ${list.length} 件，列前 ${Math.min(cap, list.length)}</span></div>
+        <div class="its">${list.slice(0, cap).map(card).join('')}</div>
+      </div>` : '';
+    const LOW = ((window.__ARENA_SEARCH__ || {}).meta || {}).lowSampleGames || 30;
+    const coreCnt = (h.coreBuilds || []).length;
+    const coreHtml = coreCnt ? `<div class="gearGrp">
+        <div class="gh"><span class="dot core"></span><b>核心套装</b><span class="cnt">按使用比例排序，不足 ${LOW} 场标「样本少」</span></div>
+        <div class="cores">${h.coreBuilds.map(c => {
+          const low = (c.games || 0) < LOW;
+          return `
+          <div class="core${low ? ' low' : ''}">
+            <div class="cico">${(c.ids || []).map(id => { const m2 = cat[id] || {}; return m2.icon ? `<img src="${m2.icon}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : ''; }).join('')}</div>
+            <div class="ctx">
+              <div class="nm">${esc((c.names || []).join(' + '))}</div>
+              <div class="ps">登场 ${c.pickRate}% · ${c.games} 场 · <span class="wr">胜率 ${c.winRate}%</span>${low ? '<span class="lowtag">样本少</span>' : ''}</div>
+            </div>
+          </div>`;
+        }).join('')}</div>
+      </div>` : '';
+    parts.push(`<div class="sec">
+      <h2>出装推荐<span class="src">${isOg ? '全球服 · OP.GG' : '外服'}</span></h2>
+      <div class="note">${isOg
+        ? '棱彩、鞋、核心套装的胜率来自 op.gg（每日更新），口径是「出这件装备的对局进前三的比例」，与英雄整体胜率同口径；鞋类普遍偏低是真实结果，不是数据错误。普通装备 op.gg 不单独统计，这一组用外服 ggez 的出场率，没有胜率。'
+        : '按该英雄的出场占比排序，外服数据未提供装备胜率。'}</div>
+      ${coreHtml}
+      ${grp('棱彩装备', 'prism', prism, PS)}
+      ${grp('鞋', 'norm', boots, BS)}
+      ${grp('普通装备', 'norm', norm, NS)}
+    </div>`);
+  }
+
+  // 拍档
+  const pairBlocks = [];
+  if (h.cnPairs && h.cnPairs.length){
+    const wr = h.cnPairs.map(p => p.winRate).filter(v => typeof v === 'number');
+    const lo = wr.length ? Math.min(...wr) : null;
+    const hi = wr.length ? Math.max(...wr) : null;
+    const range = (lo === null) ? '' : `（本页数值 ${lo}%–${hi}%）`;
+    pairBlocks.push(`<div class="sec">
+      <h2>国服拍档<span class="src">腾讯官方</span></h2>
+      <div class="note">官方「组合胜率」口径未公开${range}，与 6 队制前三率不是同一指标，仅供参考</div>
+      <div class="duos">${h.cnPairs.slice(0, 12).map(p => {
+        const o = heroOf(p.id);
+        return `<div class="duo">
+          <img src="${o ? o.avatar : ''}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+          <div>
+            <div class="nm">${o ? esc(o.name) : p.id}</div>
+            <div class="ps">组合胜率 <b>${p.winRate}%</b></div>
+          </div>
+        </div>`;
+      }).join('')}</div>
+    </div>`);
+  }
+  if (h.pairs && h.pairs.length){
+    const rows = h.pairs.map(p => {
+      const other = p.ids.map(String).find(x => x !== String(h.heroId));
+      return { other, p };
+    }).filter(x => x.other)
+      .sort((a, b) => ((b.p.reliable ? 1 : 0) - (a.p.reliable ? 1 : 0))
+                   || (b.p.games - a.p.games)
+                   || (b.p.top3Rate - a.p.top3Rate))
+      .slice(0, 12);
+    pairBlocks.push(`<div class="sec">
+      <h2>外服拍档<span class="src">ggez.gg</span></h2>
+      <div class="note">优先展示样本 ≥100 场的组合，同档内按场次排序；不足 100 场标「低样本」</div>
+      <div class="duos">${rows.map(({ other, p }) => {
+        const o = heroOf(other);
+        return `<div class="duo">
+          <img src="${o ? o.avatar : ''}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+          <div>
+            <div class="nm">${o ? esc(o.name) : other}</div>
+            <div class="ps">前三率 <b>${p.top3Rate}%</b> · ${p.games} 场${p.reliable ? '' : '<span class="lows">低样本</span>'}</div>
+          </div>
+        </div>`;
+      }).join('')}</div>
+    </div>`);
+  }
+  parts.push(...pairBlocks);
+
+  document.getElementById('body').innerHTML = parts.join('');
+  if (h.augments && h.augments.length) setupAugFilter(h);
+}
+
+/* ---------- 符文稀有度筛选（单选） ---------- */
+let augRarity = null;
+
+function setupAugFilter(h){
+  const all = h.augments.slice().sort((a, b) => b.pickShare - a.pickShare);
+  const cnt = {};
+  all.forEach(a => { cnt[a.rarity] = (cnt[a.rarity] || 0) + 1; });
+  const rs = [2, 1, 0].filter(r => cnt[r]);
+
+  function draw(){
+    const box = document.getElementById('augFilter');
+    box.innerHTML =
+      `<button class="chip${augRarity === null ? ' on' : ''}" data-r="__all">全部<span class="n">${all.length}</span></button>` +
+      rs.map(r => `<button class="chip r-chip${augRarity === r ? ' on' : ''}" data-r="${r}">
+        <span class="dot"></span>${RARITY_LABEL[r]}<span class="n">${cnt[r]}</span></button>`).join('');
+    box.querySelectorAll('.chip').forEach(el => el.onclick = () => {
+      const v = el.dataset.r;
+      augRarity = (v === '__all' || augRarity === Number(v)) ? null : Number(v);
+      draw();
+    });
+
+    const rows = (augRarity === null ? all : all.filter(a => a.rarity === augRarity)).slice(0, 18);
+    document.getElementById('augList').innerHTML = rows.length
+      ? rows.map(a => `
+        <div class="aug">
+          ${a.icon ? `<img src="${a.icon}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">` : '<div class="ph"></div>'}
+          <div>
+            <div class="nm">${esc(a.name)}<span class="rar r${a.rarity}">${RARITY_LABEL[a.rarity] || '未知'}</span></div>
+            ${a.desc ? `<div class="ds">${esc(a.desc)}</div>` : ''}
+            <div class="ps">出场占比 ${a.pickShare}%</div>
+          </div>
+        </div>`).join('')
+      : '<div class="empty">该稀有度下没有符文</div>';
+  }
+  draw();
+}
+
+/* ---------- 加载 ---------- */
+function currentId(){
+  const p = new URLSearchParams(location.search).get('id');
+  if (p) return p;
+  const m = location.hash.match(/(\d+)/);
+  return m ? m[1] : null;
+}
+
+let wantedId = null;              // 当前应展示的英雄；慢网下防止先发后至的旧包覆盖新包
+function show(id){
+  const h = heroOf(id);
+  if (!h){
+    document.getElementById('body').innerHTML =
+      '<div class="empty">找不到该英雄，请从英雄强度榜进入</div>';
+    return;
+  }
+  document.title = `${h.name} · 斗魂竞技场`;
+  augRarity = null;               // 换英雄时重置符文筛选
+  wantedId = String(id);
+  window.__HERO_DETAIL__ = null;
+  const old = document.getElementById('detailScript');
+  if (old) old.remove();
+  const s = document.createElement('script');
+  s.id = 'detailScript';
+  s.src = `data/detail/${id}.js`;
+  s.onload = () => {
+    const d = window.__HERO_DETAIL__;
+    // 只接受「当前想要的英雄」的数据，迟到的旧包直接丢弃
+    if (!d || String(d.heroId) !== wantedId) return;
+    render(d);
+  };
+  s.onerror = () => {
+    if (String(id) !== wantedId) return;
+    document.getElementById('body').innerHTML =
+      `<div class="empty">详情文件 data/detail/${id}.js 不存在</div>`;
+  };
+  document.head.appendChild(s);
+}
+
+/* ---------- 跳转搜索 ---------- */
+function setupJump(){
+  const input = document.getElementById('jump');
+  const box = document.getElementById('sugg');
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase();
+    if (!q){ box.classList.remove('on'); box.innerHTML = ''; return; }
+    const hits = INDEX.filter(h =>
+      h.name.toLowerCase().includes(q) || h.title.toLowerCase().includes(q) ||
+      h.alias.toLowerCase().includes(q) || h.keywords.some(k => k.toLowerCase().includes(q)) ||
+      h.nicknames.some(n => n.toLowerCase().includes(q))
+    ).slice(0, 12);
+    box.innerHTML = hits.length
+      ? hits.map(h => `<a href="detail.html?id=${h.heroId}">
+          <img src="${h.avatar}" alt="" onerror="this.style.visibility='hidden'">
+          ${esc(h.name)}<small>${esc(h.title)}</small></a>`).join('')
+      : '<a>没有匹配的英雄</a>';
+    box.classList.add('on');
+  });
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.jump')) box.classList.remove('on');
+  });
+}
+
+function boot(){
+  const d = window.__ARENA_SEARCH__;
+  if (!d){
+    document.getElementById('body').innerHTML =
+      '<div class="empty">数据加载失败：请确认 data/search_index.js 与本页面在同一目录</div>';
+    return;
+  }
+  INDEX = d.heroes;
+  document.getElementById('foot').innerHTML =
+    `国服数据 ${d.meta.cnDate} · 外服版本 ${d.meta.globalPatch}（${d.meta.globalMatches.toLocaleString()} 场）。<br>` +
+    '国服数据来自腾讯英雄联盟官方排行榜接口，外服数据来自 ggez.gg。两者统计口径不同，外服数据均带「外服」标注。';
+  setupJump();
+  const id = currentId();
+  if (id) show(id);
+  else document.getElementById('body').innerHTML =
+    '<div class="empty">请从英雄强度榜选择一个英雄，或在上方搜索</div>';
+}
+</script>
+<script src="data/item_meta.js"></script>
+<script src="data/search_index.js"></script>
+<script>boot();</script>
+
+
+
+<!-- 打开页面时自动检查数据是否为当天，不是则让本机 serve.py 更新 -->
+<div id="updBar" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:9999;
+  background:#1c1f24;color:#fff;font:13px/1.5 system-ui,-apple-system,'Microsoft YaHei',sans-serif;
+  padding:10px 14px;text-align:center;box-shadow:0 -2px 10px rgba(0,0,0,.18)"></div>
+<script>
+(function(){
+  if(!window.fetch) return;
+  var KEY='arenaUpdDone';
+  var API=/^https?:/.test(location.protocol)?'':'http://127.0.0.1:8080';
+  var bar=document.getElementById('updBar');
+  var reloaded=sessionStorage.getItem(KEY)==='1';
+  function fmt(d){return d&&d.length===8?d.slice(0,4)+'-'+d.slice(4,6)+'-'+d.slice(6):(d||'无');}
+  function say(t){bar.style.display='block';bar.textContent=t;}
+  function hide(){bar.style.display='none';}
+  function get(u,opt){return fetch(API+u,opt).then(function(r){return r.json();});}
+
+  function watch(){
+    var n=0;
+    function tick(){
+      get('/api/status').then(function(s){
+        if(!s) return;
+        if(s.updating){
+          say('正在更新数据：'+(s.message||'…')+'（首次可能要好几分钟，别关页面）');
+        }else if(s.error){
+          say('数据更新失败：'+s.error+'　—　继续使用现有数据');
+          setTimeout(hide,12000);return;
+        }else if(!s.stale){
+          say('数据已更新，正在刷新…');
+          sessionStorage.setItem(KEY,'1');
+          setTimeout(function(){location.reload();},900);
+          return;
+        }else if(++n>90){
+          say('更新超时，继续使用现有数据');setTimeout(hide,8000);return;
+        }
+      }).catch(function(){});
+      setTimeout(tick,4000);
+    }
+    tick();
+  }
+
+  get('/api/status').then(function(s){
+    if(!s||!s.ok) return;
+    if(s.updating) return watch();
+    if(!s.stale) return;                     // 今天已经更新过了，直接用
+    if(reloaded){ say('今天已重试过，不再自动更新（当前数据 '+fmt(s.dataDate)+'）');
+                  setTimeout(hide,6000); return; }
+    say('今天还没更新过数据，正在更新…（当前数据 '+fmt(s.dataDate)+'）');
+    get('/api/update',{method:'POST'}).then(function(r){
+      if(r&&r.started) return watch();
+      say('未能更新：'+((r&&r.reason)||'服务未启动')+'　—　继续使用现有数据');
+      setTimeout(hide,10000);
+    }).catch(function(){ hide(); });
+  }).catch(function(){ /* 没起 serve.py，就当普通静态页用 */ });
+})();
+</script>
+
+</body>
+</html>

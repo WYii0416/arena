@@ -1,0 +1,3996 @@
+[
+ {
+  "heroId": "1",
+  "name": "安妮",
+  "title": "黑暗之女",
+  "alias": "Annie",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "安妮",
+   "黑暗之女",
+   "火女",
+   "Annie",
+   "anni",
+   "heianzhinv",
+   "huonv",
+   "an",
+   "hazn",
+   "hn"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Annie.png"
+ },
+ {
+  "heroId": "2",
+  "name": "奥拉夫",
+  "title": "狂战士",
+  "alias": "Olaf",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "狂战士",
+   "奥拉夫",
+   "kzs",
+   "alf",
+   "Olaf",
+   "kuangzhanshi",
+   "aolafu"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Olaf.png"
+ },
+ {
+  "heroId": "3",
+  "name": "加里奥",
+  "title": "正义巨像",
+  "alias": "Galio",
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "keywords": [
+   "正义巨像",
+   "加里奥",
+   "Galio",
+   "jla",
+   "zyjx",
+   "zhengyijuxiang",
+   "jialiao"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Galio.png"
+ },
+ {
+  "heroId": "4",
+  "name": "崔斯特",
+  "title": "卡牌大师",
+  "alias": "TwistedFate",
+  "roles": [
+   "mage",
+   "marksman"
+  ],
+  "keywords": [
+   "卡牌大师",
+   "崔斯特",
+   "卡牌",
+   "TwistedFate",
+   "kp",
+   "cst",
+   "kpds",
+   "kapaidashi",
+   "cuisite",
+   "kapai"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/TwistedFate.png"
+ },
+ {
+  "heroId": "5",
+  "name": "赵信",
+  "title": "德邦总管",
+  "alias": "XinZhao",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "德邦总管",
+   "德邦",
+   "赵信",
+   "XinZhao",
+   "db",
+   "dbzg",
+   "zx",
+   "debangzongguan",
+   "debang",
+   "zhaoxin"
+  ],
+  "nicknames": [
+   "菊花信"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/XinZhao.png"
+ },
+ {
+  "heroId": "6",
+  "name": "厄加特",
+  "title": "无畏战车",
+  "alias": "Urgot",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "无畏战车",
+   "厄加特",
+   "ejt",
+   "wwzc",
+   "Urgot",
+   "wuweizhanche",
+   "ejiate"
+  ],
+  "nicknames": [
+   "螃蟹"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Urgot.png"
+ },
+ {
+  "heroId": "7",
+  "name": "乐芙兰",
+  "title": "诡术妖姬",
+  "alias": "Leblanc",
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "keywords": [
+   "诡术妖姬",
+   "妖姬",
+   "乐芙兰",
+   "Leblanc",
+   "lfl",
+   "yj",
+   "gsyj",
+   "guishuyaoji",
+   "yaoji",
+   "lefulan"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Leblanc.png"
+ },
+ {
+  "heroId": "8",
+  "name": "弗拉基米尔",
+  "title": "猩红收割者",
+  "alias": "Vladimir",
+  "roles": [
+   "mage",
+   "fighter"
+  ],
+  "keywords": [
+   "猩红收割者",
+   "吸血鬼",
+   "弗拉基米尔",
+   "fljme",
+   "xxg",
+   "xhsgz",
+   "Vladimir",
+   "xinghongshougezhe",
+   "xixiegui",
+   "fulajimier"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Vladimir.png"
+ },
+ {
+  "heroId": "9",
+  "name": "费德提克",
+  "title": "远古恐惧",
+  "alias": "FiddleSticks",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "远古恐惧",
+   "费德提克",
+   "稻草人",
+   "FiddleSticks",
+   "yuangukongju",
+   "feidetike",
+   "daocaoren",
+   "dcr",
+   "fdtk",
+   "ygkj"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/FiddleSticks.png"
+ },
+ {
+  "heroId": "10",
+  "name": "凯尔",
+  "title": "正义天使",
+  "alias": "Kayle",
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "keywords": [
+   "正义天使",
+   "凯尔",
+   "天使",
+   "ts",
+   "zyts",
+   "ke",
+   "Kayle",
+   "zhengyitianshi",
+   "kaier",
+   "tianshi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Kayle.png"
+ },
+ {
+  "heroId": "11",
+  "name": "易",
+  "title": "无极剑圣",
+  "alias": "MasterYi",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "无极剑圣",
+   "易",
+   "剑圣",
+   "js",
+   "y",
+   "wjjs",
+   "MasterYi",
+   "wujijiansheng",
+   "yi",
+   "jiansheng"
+  ],
+  "nicknames": [
+   "易大师"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/MasterYi.png"
+ },
+ {
+  "heroId": "12",
+  "name": "阿利斯塔",
+  "title": "牛头酋长",
+  "alias": "Alistar",
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "keywords": [
+   "阿利斯塔",
+   "牛头",
+   "牛头酋长",
+   "酋长",
+   "alisita",
+   "niutou",
+   "niutouqiuzhang",
+   "qiuzhang",
+   "Alistar",
+   "alst",
+   "nt",
+   "ntqz",
+   "qz"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Alistar.png"
+ },
+ {
+  "heroId": "13",
+  "name": "瑞兹",
+  "title": "符文法师",
+  "alias": "Ryze",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "符文法师",
+   "瑞兹",
+   "Ryze",
+   "光头",
+   "rz",
+   "fwfs",
+   "gt",
+   "fuwenfashi",
+   "ruizi",
+   "guangtou"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Ryze.png"
+ },
+ {
+  "heroId": "14",
+  "name": "赛恩",
+  "title": "亡灵战神",
+  "alias": "Sion",
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "keywords": [
+   "亡灵战神",
+   "塞恩",
+   "赛恩",
+   "se",
+   "wlzs",
+   "Sion",
+   "wanglingzhanshen",
+   "saien"
+  ],
+  "nicknames": [
+   "老司机"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Sion.png"
+ },
+ {
+  "heroId": "15",
+  "name": "希维尔",
+  "title": "战争女神",
+  "alias": "Sivir",
+  "roles": [
+   "marksman"
+  ],
+  "keywords": [
+   "战争女神",
+   "轮子妈",
+   "希维尔",
+   "lzm",
+   "xwe",
+   "zzns",
+   "Sivir",
+   "zhanzhengnvshen",
+   "lunzima",
+   "xiweier"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Sivir.png"
+ },
+ {
+  "heroId": "16",
+  "name": "索拉卡",
+  "title": "众星之子",
+  "alias": "Soraka",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "众星之子",
+   "索拉卡",
+   "星妈",
+   "奶妈",
+   "xm",
+   "nm",
+   "slk",
+   "zxzz",
+   "Soraka",
+   "zhongxingzhizi",
+   "suolaka",
+   "xingma",
+   "naima"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Soraka.png"
+ },
+ {
+  "heroId": "17",
+  "name": "提莫",
+  "title": "迅捷斥候",
+  "alias": "Teemo",
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "keywords": [
+   "迅捷斥候",
+   "提莫",
+   "timo",
+   "Teemo",
+   "tm",
+   "xjch",
+   "xunjiechihou",
+   "timo"
+  ],
+  "nicknames": [
+   "提百万",
+   "蘑菇"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Teemo.png"
+ },
+ {
+  "heroId": "18",
+  "name": "崔丝塔娜",
+  "title": "麦林炮手",
+  "alias": "Tristana",
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "keywords": [
+   "麦林炮手",
+   "小炮",
+   "崔丝塔娜",
+   "xp",
+   "cstn",
+   "mlps",
+   "Tristana",
+   "mailinpaoshou",
+   "xiaopao",
+   "cuisitana"
+  ],
+  "nicknames": [
+   "蓝精灵"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Tristana.png"
+ },
+ {
+  "heroId": "19",
+  "name": "沃里克",
+  "title": "祖安怒兽",
+  "alias": "Warwick",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "祖安怒兽",
+   "沃里克",
+   "狼人",
+   "lr",
+   "wlk",
+   "zans",
+   "Warwick",
+   "zuannushou",
+   "wolike",
+   "langren"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Warwick.png"
+ },
+ {
+  "heroId": "20",
+  "name": "努努和威朗普",
+  "title": "雪原双子",
+  "alias": "Nunu",
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "keywords": [
+   "雪原双子",
+   "努努和威朗普",
+   "努努",
+   "雪人",
+   "Nunu",
+   "nn",
+   "xr",
+   "xysz",
+   "mmhwlp",
+   "xueyuanshuangzi",
+   "nunuheweilangpu",
+   "nunu",
+   "xueren"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Nunu.png"
+ },
+ {
+  "heroId": "21",
+  "name": "厄运小姐",
+  "title": "赏金猎人",
+  "alias": "MissFortune",
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "keywords": [
+   "赏金猎人",
+   "赏金",
+   "厄运小姐",
+   "MF",
+   "MissFortune",
+   "sj",
+   "sjlr",
+   "eyxj",
+   "shangjinlieren",
+   "shangjin",
+   "eyunxiaojie"
+  ],
+  "nicknames": [
+   "女枪",
+   "好运姐"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/MissFortune.png"
+ },
+ {
+  "heroId": "22",
+  "name": "艾希",
+  "title": "寒冰射手",
+  "alias": "Ashe",
+  "roles": [
+   "marksman",
+   "support"
+  ],
+  "keywords": [
+   "艾希",
+   "寒冰",
+   "爱射",
+   "艾射",
+   "冰弓",
+   "Ashe",
+   "aixi",
+   "hanbing",
+   "aishe",
+   "aishe",
+   "binggong",
+   "ax",
+   "hb",
+   "as",
+   "bg"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Ashe.png"
+ },
+ {
+  "heroId": "23",
+  "name": "泰达米尔",
+  "title": "蛮族之王",
+  "alias": "Tryndamere",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "蛮族之王",
+   "蛮王",
+   "泰达米尔",
+   "Tryndamere",
+   "tdme",
+   "mw",
+   "mzzw",
+   "manzuzhiwang",
+   "manwang",
+   "taidamier"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Tryndamere.png"
+ },
+ {
+  "heroId": "24",
+  "name": "贾克斯",
+  "title": "武器大师",
+  "alias": "Jax",
+  "roles": [
+   "fighter"
+  ],
+  "keywords": [
+   "武器大师",
+   "贾克斯",
+   "武器",
+   "Jax",
+   "wq",
+   "jks",
+   "wqds",
+   "wuqidashi",
+   "jiakesi",
+   "wuqi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Jax.png"
+ },
+ {
+  "heroId": "25",
+  "name": "莫甘娜",
+  "title": "堕落天使",
+  "alias": "Morgana",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "堕落天使",
+   "莫甘娜",
+   "MGN",
+   "dlts",
+   "Morgana",
+   "duoluotianshi",
+   "moganna"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Morgana.png"
+ },
+ {
+  "heroId": "26",
+  "name": "基兰",
+  "title": "时光守护者",
+  "alias": "Zilean",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "时光守护者",
+   "基兰",
+   "Zilean",
+   "jl",
+   "sgshz",
+   "时光老人",
+   "时光老头",
+   "shiguangshouhuzhe",
+   "jilan",
+   "shiguanglaoren",
+   "shiguanglaotou"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Zilean.png"
+ },
+ {
+  "heroId": "27",
+  "name": "辛吉德",
+  "title": "炼金术士",
+  "alias": "Singed",
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "keywords": [
+   "炼金术士",
+   "辛吉德",
+   "炼金",
+   "lj",
+   "xjd",
+   "ljss",
+   "Singed",
+   "lianjinshushi",
+   "xinjide",
+   "lianjin"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Singed.png"
+ },
+ {
+  "heroId": "28",
+  "name": "伊芙琳",
+  "title": "痛苦之拥",
+  "alias": "Evelynn",
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "keywords": [
+   "痛苦之拥",
+   "伊芙琳",
+   "寡妇",
+   "Evelynn",
+   "tongkuzhiyong",
+   "yifulin",
+   "guafu",
+   "gf",
+   "tkzy",
+   "yfl"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Evelynn.png"
+ },
+ {
+  "heroId": "29",
+  "name": "图奇",
+  "title": "瘟疫之源",
+  "alias": "Twitch",
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "keywords": [
+   "瘟疫之源",
+   "图奇",
+   "老鼠",
+   "Twitch",
+   "ls",
+   "tq",
+   "wyzy",
+   "wenyizhiyuan",
+   "tuqi",
+   "laoshu"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Twitch.png"
+ },
+ {
+  "heroId": "30",
+  "name": "卡尔萨斯",
+  "title": "死亡颂唱者",
+  "alias": "Karthus",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "死亡颂唱者",
+   "卡尔萨斯",
+   "死歌",
+   "Karthus",
+   "sg",
+   "kess",
+   "swscz",
+   "siwangsongchangzhe",
+   "kaersasi",
+   "sige"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Karthus.png"
+ },
+ {
+  "heroId": "31",
+  "name": "科加斯",
+  "title": "虚空恐惧",
+  "alias": "Chogath",
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "keywords": [
+   "虚空恐惧",
+   "科加斯",
+   "大虫子",
+   "虫子",
+   "Chogath",
+   "xukongkongju",
+   "kejiasi",
+   "dachongzi",
+   "chongzi",
+   "xkkj",
+   "kjs",
+   "dcz",
+   "cz"
+  ],
+  "nicknames": [
+   "大虫子"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Chogath.png"
+ },
+ {
+  "heroId": "32",
+  "name": "阿木木",
+  "title": "殇之木乃伊",
+  "alias": "Amumu",
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "keywords": [
+   "阿木木",
+   "木乃伊",
+   "分头",
+   "殇之木乃伊",
+   "木木",
+   "伤之木乃伊",
+   "amumu",
+   "munaiyi",
+   "fentou",
+   "shangzhimunaiyi",
+   "amm",
+   "szmny",
+   "mny",
+   "ft",
+   "mm",
+   "mumu"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Amumu.png"
+ },
+ {
+  "heroId": "33",
+  "name": "拉莫斯",
+  "title": "披甲龙龟",
+  "alias": "Rammus",
+  "roles": [
+   "tank"
+  ],
+  "keywords": [
+   "披甲龙龟",
+   "拉莫斯",
+   "龙龟",
+   "lg",
+   "pjlg",
+   "lms",
+   "Rammus",
+   "pijialonggui",
+   "lamosi",
+   "longgui"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Rammus.png"
+ },
+ {
+  "heroId": "34",
+  "name": "艾尼维亚",
+  "title": "冰晶凤凰",
+  "alias": "Anivia",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "凤凰",
+   "冰晶凤凰",
+   "艾尼维亚",
+   "Anivia",
+   "fenghuang",
+   "bingjingfenghuang",
+   "ainiweiya",
+   "anwy",
+   "bjfh",
+   "fh"
+  ],
+  "nicknames": [
+   "冰鸟"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Anivia.png"
+ },
+ {
+  "heroId": "35",
+  "name": "萨科",
+  "title": "恶魔小丑",
+  "alias": "Shaco",
+  "roles": [
+   "assassin"
+  ],
+  "keywords": [
+   "恶魔小丑",
+   "小丑",
+   "沙扣",
+   "沙口",
+   "萨科",
+   "xc",
+   "emxc",
+   "sk",
+   "emoxiaochou",
+   "xiaochou",
+   "sake",
+   "Shaco"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Shaco.png"
+ },
+ {
+  "heroId": "36",
+  "name": "蒙多医生",
+  "title": "祖安狂人",
+  "alias": "DrMundo",
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "keywords": [
+   "祖安狂人",
+   "蒙多医生",
+   "蒙多",
+   "DrMundo",
+   "zuankuangren",
+   "mengduoyisheng",
+   "mengduo",
+   "md",
+   "mdys",
+   "zakr"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/DrMundo.png"
+ },
+ {
+  "heroId": "37",
+  "name": "娑娜",
+  "title": "琴瑟仙女",
+  "alias": "Sona",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "琴瑟仙女",
+   "琴女",
+   "娑娜",
+   "sn",
+   "qn",
+   "qsxn",
+   "Sona",
+   "qinsexiannv",
+   "qinnv",
+   "suona"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Sona.png"
+ },
+ {
+  "heroId": "38",
+  "name": "卡萨丁",
+  "title": "虚空行者",
+  "alias": "Kassadin",
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "keywords": [
+   "虚空行者",
+   "卡萨丁",
+   "ksd",
+   "xkxz",
+   "Kassadin",
+   "xukongxingzhe",
+   "kasading"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Kassadin.png"
+ },
+ {
+  "heroId": "39",
+  "name": "艾瑞莉娅",
+  "title": "刀锋舞者",
+  "alias": "Irelia",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "刀锋舞者",
+   "艾瑞莉娅",
+   "女刀",
+   "女刀锋",
+   "Irelia",
+   "nd",
+   "ndf",
+   "dfwz",
+   "arly",
+   "daofengwuzhe",
+   "airuiliya",
+   "nvdao",
+   "nvdaofeng"
+  ],
+  "nicknames": [
+   "刀妹"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Irelia.png"
+ },
+ {
+  "heroId": "40",
+  "name": "迦娜",
+  "title": "风暴之怒",
+  "alias": "Janna",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "风暴之怒",
+   "迦娜",
+   "风女",
+   "fn",
+   "jn",
+   "fbzn",
+   "Janna",
+   "fengbaozhinu",
+   "jiana",
+   "fengnv"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Janna.png"
+ },
+ {
+  "heroId": "41",
+  "name": "普朗克",
+  "title": "海洋之灾",
+  "alias": "Gangplank",
+  "roles": [
+   "fighter"
+  ],
+  "keywords": [
+   "海洋之灾",
+   "普朗克",
+   "船长",
+   "plk",
+   "cz",
+   "hyzz",
+   "Gangplank",
+   "haiyangzhizai",
+   "pulangke",
+   "chuanzhang"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Gangplank.png"
+ },
+ {
+  "heroId": "42",
+  "name": "库奇",
+  "title": "英勇投弹手",
+  "alias": "Corki",
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "keywords": [
+   "英勇投弹手",
+   "库奇",
+   "飞机",
+   "Corki",
+   "yingyongtoudanshou",
+   "kuqi",
+   "feiji",
+   "fj",
+   "kq",
+   "yytds"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Corki.png"
+ },
+ {
+  "heroId": "43",
+  "name": "卡尔玛",
+  "title": "天启者",
+  "alias": "Karma",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "天启者",
+   "卡尔玛",
+   "扇子妈",
+   "Karma",
+   "szm",
+   "kem",
+   "tqz",
+   "tianqizhe",
+   "kaerma",
+   "shanzima"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Karma.png"
+ },
+ {
+  "heroId": "44",
+  "name": "塔里克",
+  "title": "瓦洛兰之盾",
+  "alias": "Taric",
+  "roles": [
+   "support",
+   "tank"
+  ],
+  "keywords": [
+   "瓦洛兰之盾",
+   "塔里克",
+   "宝石",
+   "bs",
+   "tlk",
+   "wllzd",
+   "Taric",
+   "waluolanzhidun",
+   "talike",
+   "baoshi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Taric.png"
+ },
+ {
+  "heroId": "45",
+  "name": "维迦",
+  "title": "邪恶小法师",
+  "alias": "Veigar",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "邪恶小法师",
+   "小法师",
+   "维迦",
+   "xfs",
+   "xexfs",
+   "wj",
+   "Veigar",
+   "xieexiaofashi",
+   "xiaofashi",
+   "weijia"
+  ],
+  "nicknames": [
+   "小法"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Veigar.png"
+ },
+ {
+  "heroId": "48",
+  "name": "特朗德尔",
+  "title": "巨魔之王",
+  "alias": "Trundle",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "巨魔之王",
+   "巨魔",
+   "特朗德尔",
+   "Trundle",
+   "jm",
+   "jmzw",
+   "tlde",
+   "jumozhiwang",
+   "jumo",
+   "telangdeer"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Trundle.png"
+ },
+ {
+  "heroId": "50",
+  "name": "斯维因",
+  "title": "诺克萨斯统领",
+  "alias": "Swain",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "诺克萨斯统领",
+   "乌鸦",
+   "斯维因",
+   "swy",
+   "wy",
+   "nksstl",
+   "Swain",
+   "nuokesasitongling",
+   "wuya",
+   "siweiyin"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Swain.png"
+ },
+ {
+  "heroId": "51",
+  "name": "凯特琳",
+  "title": "皮城女警",
+  "alias": "Caitlyn",
+  "roles": [
+   "marksman"
+  ],
+  "keywords": [
+   "皮城女警",
+   "凯特琳",
+   "女警",
+   "皮城",
+   "Caitlyn",
+   "pichengnvjing",
+   "kaitelin",
+   "nvjing",
+   "picheng",
+   "pc",
+   "nj",
+   "pcnj",
+   "ctl"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Caitlyn.png"
+ },
+ {
+  "heroId": "53",
+  "name": "布里茨",
+  "title": "蒸汽机器人",
+  "alias": "Blitzcrank",
+  "roles": [
+   "tank",
+   "fighter",
+   "support"
+  ],
+  "keywords": [
+   "蒸汽机器人",
+   "布里茨",
+   "机器人",
+   "Blitzcrank",
+   "zhengqijiqiren",
+   "bulici",
+   "jiqiren",
+   "zqjqr",
+   "jqr",
+   "blc"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Blitzcrank.png"
+ },
+ {
+  "heroId": "54",
+  "name": "墨菲特",
+  "title": "熔岩巨兽",
+  "alias": "Malphite",
+  "roles": [
+   "tank",
+   "mage"
+  ],
+  "keywords": [
+   "熔岩巨兽",
+   "墨菲特",
+   "石头人",
+   "Malphite",
+   "str",
+   "mft",
+   "ryjs",
+   "rongyanjushou",
+   "mofeite",
+   "shitouren"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Malphite.png"
+ },
+ {
+  "heroId": "55",
+  "name": "卡特琳娜",
+  "title": "不祥之刃",
+  "alias": "Katarina",
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "keywords": [
+   "不祥之刃",
+   "卡特琳娜",
+   "卡特",
+   "kt",
+   "ktln",
+   "bxzr",
+   "不详",
+   "bx",
+   "Katarina",
+   "buxiangzhiren",
+   "katelinna",
+   "kate",
+   "buxiang"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Katarina.png"
+ },
+ {
+  "heroId": "56",
+  "name": "魔腾",
+  "title": "永恒梦魇",
+  "alias": "Nocturne",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "永恒梦魇",
+   "魔腾",
+   "noc",
+   "Nocturne",
+   "梦魇",
+   "my",
+   "yhmy",
+   "mt",
+   "yonghengmengyan",
+   "moteng",
+   "mengyan"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Nocturne.png"
+ },
+ {
+  "heroId": "57",
+  "name": "茂凯",
+  "title": "扭曲树精",
+  "alias": "Maokai",
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "keywords": [
+   "扭曲树精",
+   "茂凯",
+   "大树",
+   "ds",
+   "mk",
+   "nqsj",
+   "Maokai",
+   "niuqushujing",
+   "maokai",
+   "dashu"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Maokai.png"
+ },
+ {
+  "heroId": "58",
+  "name": "雷克顿",
+  "title": "荒漠屠夫",
+  "alias": "Renekton",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "荒漠屠夫",
+   "鳄鱼",
+   "雷克顿",
+   "ey",
+   "lkd",
+   "mmtf",
+   "huangmotufu",
+   "eyu",
+   "leikedun"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Renekton.png"
+ },
+ {
+  "heroId": "59",
+  "name": "嘉文四世",
+  "title": "德玛西亚皇子",
+  "alias": "JarvanIV",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "德玛西亚皇子",
+   "嘉文四世",
+   "皇子",
+   "嘉文",
+   "JarvanIV",
+   "jw",
+   "hz",
+   "dmxyhz",
+   "jwss",
+   "demaxiyahuangzi",
+   "jiawensishi",
+   "huangzi",
+   "jiawen"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/JarvanIV.png"
+ },
+ {
+  "heroId": "60",
+  "name": "伊莉丝",
+  "title": "蜘蛛女皇",
+  "alias": "Elise",
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "keywords": [
+   "蜘蛛女皇",
+   "伊莉丝",
+   "蜘蛛",
+   "Elise",
+   "zz",
+   "zznh",
+   "yls",
+   "zhizhunvhuang",
+   "yilisi",
+   "zhizhu"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Elise.png"
+ },
+ {
+  "heroId": "61",
+  "name": "奥莉安娜",
+  "title": "发条魔灵",
+  "alias": "Orianna",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "发条魔灵",
+   "奥莉安娜",
+   "发条",
+   "Orianna",
+   "ftml",
+   "ft",
+   "alan",
+   "fatiaomoling",
+   "aolianna",
+   "fatiao"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Orianna.png"
+ },
+ {
+  "heroId": "62",
+  "name": "孙悟空",
+  "title": "齐天大圣",
+  "alias": "MonkeyKing",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "齐天大圣",
+   "孙悟空",
+   "MonkeyKing",
+   "猴子",
+   "hz",
+   "qtds",
+   "swk",
+   "qitiandasheng",
+   "sunwukong",
+   "houzi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/MonkeyKing.png"
+ },
+ {
+  "heroId": "63",
+  "name": "布兰德",
+  "title": "复仇焰魂",
+  "alias": "Brand",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "复仇焰魂",
+   "布兰德",
+   "火男",
+   "Brand",
+   "fuchouyanhun",
+   "bulande",
+   "huonan",
+   "cfyh",
+   "bld",
+   "hn"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Brand.png"
+ },
+ {
+  "heroId": "64",
+  "name": "李青",
+  "title": "盲僧",
+  "alias": "LeeSin",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "盲僧",
+   "瞎子",
+   "李青",
+   "lq",
+   "xz",
+   "ms",
+   "LeeSin",
+   "mangseng",
+   "xiazi",
+   "liqing"
+  ],
+  "nicknames": [
+   "小学僧"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/LeeSin.png"
+ },
+ {
+  "heroId": "67",
+  "name": "薇恩",
+  "title": "暗夜猎手",
+  "alias": "Vayne",
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "keywords": [
+   "暗夜猎手",
+   "薇恩",
+   "vn",
+   "Vayne",
+   "ve",
+   "ayls",
+   "anyelieshou",
+   "weien"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Vayne.png"
+ },
+ {
+  "heroId": "68",
+  "name": "兰博",
+  "title": "机械公敌",
+  "alias": "Rumble",
+  "roles": [
+   "fighter",
+   "mage"
+  ],
+  "keywords": [
+   "机械公敌",
+   "兰博",
+   "Rumble",
+   "lb",
+   "jxgd",
+   "jixiegongdi",
+   "lanbo"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Rumble.png"
+ },
+ {
+  "heroId": "69",
+  "name": "卡西奥佩娅",
+  "title": "魔蛇之拥",
+  "alias": "Cassiopeia",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "魔蛇之拥",
+   "卡西奥佩娅",
+   "蛇女",
+   "Cassiopeia",
+   "moshezhiyong",
+   "kaxiaopeiya",
+   "shenv",
+   "mszy",
+   "kxapy",
+   "sn"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Cassiopeia.png"
+ },
+ {
+  "heroId": "72",
+  "name": "斯卡纳",
+  "title": "上古领主",
+  "alias": "Skarner",
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "keywords": [
+   "水晶先锋",
+   "斯卡纳",
+   "skn",
+   "sjxf",
+   "蝎子",
+   "xz",
+   "Skarner",
+   "shuijingxianfeng",
+   "sikana",
+   "xiezi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Skarner.png"
+ },
+ {
+  "heroId": "74",
+  "name": "黑默丁格",
+  "title": "大发明家",
+  "alias": "Heimerdinger",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "大发明家",
+   "黑默丁格",
+   "大头",
+   "Heimerdinger",
+   "dt",
+   "dfmj",
+   "hmdg",
+   "dafamingjia",
+   "heimodingge",
+   "datou"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Heimerdinger.png"
+ },
+ {
+  "heroId": "75",
+  "name": "内瑟斯",
+  "title": "沙漠死神",
+  "alias": "Nasus",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "沙漠死神",
+   "内瑟斯",
+   "狗头",
+   "gt",
+   "nss",
+   "smss",
+   "Nasus",
+   "shamosishen",
+   "neisesi",
+   "goutou"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Nasus.png"
+ },
+ {
+  "heroId": "76",
+  "name": "奈德丽",
+  "title": "狂野女猎手",
+  "alias": "Nidalee",
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "keywords": [
+   "狂野女猎手",
+   "奈德丽",
+   "豹女",
+   "bn",
+   "ndl",
+   "kynls",
+   "Nidalee",
+   "kuangyenvlieshou",
+   "naideli",
+   "baonv"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Nidalee.png"
+ },
+ {
+  "heroId": "77",
+  "name": "乌迪尔",
+  "title": "兽灵行者",
+  "alias": "Udyr",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "兽灵行者",
+   "乌迪尔",
+   "Udyr",
+   "wde",
+   "slxz",
+   "UD",
+   "shoulingxingzhe",
+   "wudier"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Udyr.png"
+ },
+ {
+  "heroId": "78",
+  "name": "波比",
+  "title": "圣锤之毅",
+  "alias": "Poppy",
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "keywords": [
+   "圣锤之毅",
+   "波比",
+   "bb",
+   "sczy",
+   "Poppy",
+   "shengchuizhiyi",
+   "bobi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Poppy.png"
+ },
+ {
+  "heroId": "79",
+  "name": "古拉加斯",
+  "title": "酒桶",
+  "alias": "Gragas",
+  "roles": [
+   "fighter",
+   "mage"
+  ],
+  "keywords": [
+   "酒桶",
+   "古拉加斯",
+   "啤酒人",
+   "肉蛋葱鸡",
+   "Gragas",
+   "pjr",
+   "jt",
+   "gljs",
+   "rdcj",
+   "jiutong",
+   "gulajiasi",
+   "pijiuren",
+   "roudancongji"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Gragas.png"
+ },
+ {
+  "heroId": "80",
+  "name": "潘森",
+  "title": "不屈之枪",
+  "alias": "Pantheon",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "不屈之枪",
+   "潘森",
+   "Pantheon",
+   "PS",
+   "bqzq",
+   "buquzhiqiang",
+   "pansen"
+  ],
+  "nicknames": [
+   "斯巴达"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Pantheon.png"
+ },
+ {
+  "heroId": "81",
+  "name": "伊泽瑞尔",
+  "title": "探险家",
+  "alias": "Ezreal",
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "keywords": [
+   "探险家",
+   "伊泽瑞尔",
+   "ez",
+   "Ezreal",
+   "tanxianjia",
+   "yizeruier",
+   "txj",
+   "yzrr"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Ezreal.png"
+ },
+ {
+  "heroId": "82",
+  "name": "莫德凯撒",
+  "title": "铁铠冥魂",
+  "alias": "Mordekaiser",
+  "roles": [
+   "fighter",
+   "mage"
+  ],
+  "keywords": [
+   "铁铠冥魂",
+   "莫德凯撒",
+   "铁男",
+   "Mordekaiser",
+   "tn",
+   "mdks",
+   "tkmh",
+   "tiekaiminghun",
+   "modekaisa",
+   "tienan"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Mordekaiser.png"
+ },
+ {
+  "heroId": "83",
+  "name": "约里克",
+  "title": "牧魂人",
+  "alias": "Yorick",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "牧魂人",
+   "约里克",
+   "掘墓人",
+   "jmr",
+   "mhr",
+   "ylk",
+   "Yorick",
+   "muhunren",
+   "yuelike",
+   "juemuren"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Yorick.png"
+ },
+ {
+  "heroId": "84",
+  "name": "阿卡丽",
+  "title": "离群之刺",
+  "alias": "Akali",
+  "roles": [
+   "assassin"
+  ],
+  "keywords": [
+   "阿卡丽",
+   "离群之刺",
+   "akali",
+   "liqunzhici",
+   "akl",
+   "lqzc"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Akali.png"
+ },
+ {
+  "heroId": "85",
+  "name": "凯南",
+  "title": "狂暴之心",
+  "alias": "Kennen",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "狂暴之心",
+   "凯南",
+   "kn",
+   "kbzx",
+   "Kennen",
+   "kuangbaozhixin",
+   "kainan"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Kennen.png"
+ },
+ {
+  "heroId": "86",
+  "name": "盖伦",
+  "title": "德玛西亚之力",
+  "alias": "Garen",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "德玛西亚之力",
+   "盖伦",
+   "大宝剑",
+   "Garen",
+   "dbj",
+   "gl",
+   "dmxyzl",
+   "demaxiyazhili",
+   "gailun",
+   "dabaojian"
+  ],
+  "nicknames": [
+   "草丛伦"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Garen.png"
+ },
+ {
+  "heroId": "89",
+  "name": "蕾欧娜",
+  "title": "曙光女神",
+  "alias": "Leona",
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "keywords": [
+   "曙光女神",
+   "蕾欧娜",
+   "日女",
+   "曙光",
+   "女坦",
+   "nt",
+   "rn",
+   "sg",
+   "lon",
+   "sgns",
+   "shuguangnvshen",
+   "leiouna",
+   "rinv",
+   "shuguang",
+   "Leona",
+   "nvtan"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Leona.png"
+ },
+ {
+  "heroId": "90",
+  "name": "玛尔扎哈",
+  "title": "虚空先知",
+  "alias": "Malzahar",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "虚空先知",
+   "玛尔扎哈",
+   "蚂蚱",
+   "马尔扎哈",
+   "Malzahar",
+   "mz",
+   "mezh",
+   "xkxz",
+   "xukongxianzhi",
+   "maerzhaha",
+   "mazha",
+   "maerzhaha"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Malzahar.png"
+ },
+ {
+  "heroId": "91",
+  "name": "泰隆",
+  "title": "刀锋之影",
+  "alias": "Talon",
+  "roles": [
+   "assassin"
+  ],
+  "keywords": [
+   "刀锋之影",
+   "男刀",
+   "泰隆",
+   "tl",
+   "nd",
+   "dfzy",
+   "Talon",
+   "daofengzhiying",
+   "nandao",
+   "tailong"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Talon.png"
+ },
+ {
+  "heroId": "92",
+  "name": "锐雯",
+  "title": "放逐之刃",
+  "alias": "Riven",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "放逐之刃",
+   "锐雯",
+   "Riven",
+   "rw",
+   "fzzr",
+   "fangzhuzhiren",
+   "ruiwen"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Riven.png"
+ },
+ {
+  "heroId": "96",
+  "name": "克格莫",
+  "title": "深渊巨口",
+  "alias": "KogMaw",
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "keywords": [
+   "深渊巨口",
+   "克格莫",
+   "大嘴",
+   "KogMaw",
+   "dz",
+   "kgm",
+   "syjk",
+   "shenyuanjukou",
+   "kegemo",
+   "dazui"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/KogMaw.png"
+ },
+ {
+  "heroId": "98",
+  "name": "慎",
+  "title": "暮光之眼",
+  "alias": "Shen",
+  "roles": [
+   "tank"
+  ],
+  "keywords": [
+   "暮光之眼",
+   "慎",
+   "yaozi",
+   "s",
+   "mgzy",
+   "Shen",
+   "muguangzhiyan",
+   "shen"
+  ],
+  "nicknames": [
+   "腰子"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Shen.png"
+ },
+ {
+  "heroId": "99",
+  "name": "拉克丝",
+  "title": "光辉女郎",
+  "alias": "Lux",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "光辉女郎",
+   "拉克丝",
+   "光辉",
+   "lux",
+   "lks",
+   "gh",
+   "ghnl",
+   "guanghuinvlang",
+   "lakesi",
+   "guanghui"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Lux.png"
+ },
+ {
+  "heroId": "101",
+  "name": "泽拉斯",
+  "title": "远古巫灵",
+  "alias": "Xerath",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "远古巫灵",
+   "泽拉斯",
+   "guancaiban",
+   "gbc",
+   "zls",
+   "ygwl",
+   "Xerath",
+   "yuanguwuling",
+   "zelasi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Xerath.png"
+ },
+ {
+  "heroId": "102",
+  "name": "希瓦娜",
+  "title": "龙血武姬",
+  "alias": "Shyvana",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "龙血武姬",
+   "龙女",
+   "希瓦娜",
+   "ln",
+   "xwn",
+   "lxwj",
+   "Shyvana",
+   "longxuewuji",
+   "longnv",
+   "xiwana"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Shyvana.png"
+ },
+ {
+  "heroId": "103",
+  "name": "阿狸",
+  "title": "九尾妖狐",
+  "alias": "Ahri",
+  "roles": [
+   "mage",
+   "assassin"
+  ],
+  "keywords": [
+   "九尾",
+   "九尾妖狐",
+   "狐狸",
+   "阿狸",
+   "jiuwei",
+   "jiuweiyaohu",
+   "huli",
+   "ali",
+   "ahri",
+   "jwyh",
+   "al",
+   "hl",
+   "jw"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Ahri.png"
+ },
+ {
+  "heroId": "104",
+  "name": "格雷福斯",
+  "title": "法外狂徒",
+  "alias": "Graves",
+  "roles": [
+   "marksman"
+  ],
+  "keywords": [
+   "法外狂徒",
+   "格雷福斯",
+   "男枪",
+   "Graves",
+   "nq",
+   "glfs",
+   "fwkt",
+   "fawaikuangtu",
+   "geleifusi",
+   "nanqiang"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Graves.png"
+ },
+ {
+  "heroId": "105",
+  "name": "菲兹",
+  "title": "潮汐海灵",
+  "alias": "Fizz",
+  "roles": [
+   "assassin",
+   "fighter"
+  ],
+  "keywords": [
+   "潮汐海灵",
+   "菲兹",
+   "小鱼人",
+   "Fizz",
+   "fz",
+   "xyr",
+   "cxhl",
+   "chaoxihailing",
+   "feizi",
+   "xiaoyuren"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Fizz.png"
+ },
+ {
+  "heroId": "106",
+  "name": "沃利贝尔",
+  "title": "不灭狂雷",
+  "alias": "Volibear",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "不灭狂雷",
+   "沃利贝尔",
+   "Volibear",
+   "狗熊",
+   "gx",
+   "wlbe",
+   "bmkl",
+   "bumiekuanglei",
+   "wolibeier",
+   "gouxiong"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Volibear.png"
+ },
+ {
+  "heroId": "107",
+  "name": "雷恩加尔",
+  "title": "傲之追猎者",
+  "alias": "Rengar",
+  "roles": [
+   "assassin",
+   "fighter"
+  ],
+  "keywords": [
+   "傲之追猎者",
+   "狮子狗",
+   "雷恩加尔",
+   "szg",
+   "leje",
+   "azzlz",
+   "Rengar",
+   "aozhizhuiliezhe",
+   "shizigou",
+   "leienjiaer"
+  ],
+  "nicknames": [
+   "老狗"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Rengar.png"
+ },
+ {
+  "heroId": "110",
+  "name": "韦鲁斯",
+  "title": "惩戒之箭",
+  "alias": "Varus",
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "keywords": [
+   "惩戒之箭",
+   "韦鲁斯",
+   "维鲁斯",
+   "wls",
+   "cjzj",
+   "Varus",
+   "chengjiezhijian",
+   "weilusi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Varus.png"
+ },
+ {
+  "heroId": "111",
+  "name": "诺提勒斯",
+  "title": "深海泰坦",
+  "alias": "Nautilus",
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "keywords": [
+   "深海泰坦",
+   "诺提勒斯",
+   "泰坦",
+   "Nautilus",
+   "tt",
+   "ntls",
+   "shtt",
+   "shenhaitaitan",
+   "nuotileisi",
+   "taitan"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Nautilus.png"
+ },
+ {
+  "heroId": "112",
+  "name": "维克托",
+  "title": "奥术先驱",
+  "alias": "Viktor",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "机械先驱",
+   "维克托",
+   "三只手",
+   "szs",
+   "wkt",
+   "jxxq",
+   "Viktor",
+   "jixiexianqu",
+   "weiketuo",
+   "sanzhishou"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Viktor.png"
+ },
+ {
+  "heroId": "113",
+  "name": "瑟庄妮",
+  "title": "北地之怒",
+  "alias": "Sejuani",
+  "roles": [
+   "tank"
+  ],
+  "keywords": [
+   "北地之怒",
+   "猪妹",
+   "瑟庄妮",
+   "zm",
+   "szn",
+   "bdzn",
+   "Sejuani",
+   "beidizhinu",
+   "zhumei",
+   "sezhuangni"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Sejuani.png"
+ },
+ {
+  "heroId": "114",
+  "name": "菲奥娜",
+  "title": "无双剑姬",
+  "alias": "Fiora",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "无双剑姬",
+   "菲奥娜",
+   "剑姬",
+   "Fiora",
+   "jj",
+   "wsjj",
+   "fan",
+   "wushuangjianji",
+   "feiaona",
+   "jianji"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Fiora.png"
+ },
+ {
+  "heroId": "115",
+  "name": "吉格斯",
+  "title": "爆破鬼才",
+  "alias": "Ziggs",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "爆破鬼才",
+   "炸弹人",
+   "吉格斯",
+   "Ziggs",
+   "jgs",
+   "zdr",
+   "bpgc",
+   "baopoguicai",
+   "zhadanren",
+   "jigesi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Ziggs.png"
+ },
+ {
+  "heroId": "117",
+  "name": "璐璐",
+  "title": "仙灵女巫",
+  "alias": "Lulu",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "仙灵女巫",
+   "璐璐",
+   "ll",
+   "xlnw",
+   "Lulu",
+   "xianlingnvwu",
+   "lulu"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Lulu.png"
+ },
+ {
+  "heroId": "119",
+  "name": "德莱文",
+  "title": "荣耀行刑官",
+  "alias": "Draven",
+  "roles": [
+   "marksman"
+  ],
+  "keywords": [
+   "荣耀行刑官",
+   "德莱文",
+   "Draven",
+   "rongyaoxingxingguan",
+   "delaiwen",
+   "ryxxg",
+   "dlw"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Draven.png"
+ },
+ {
+  "heroId": "120",
+  "name": "赫卡里姆",
+  "title": "战争之影",
+  "alias": "Hecarim",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "战争之影",
+   "赫卡里姆",
+   "人马",
+   "Hecarim",
+   "rm",
+   "zzzy",
+   "hlkm",
+   "zhanzhengzhiying",
+   "hekalimu",
+   "renma"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Hecarim.png"
+ },
+ {
+  "heroId": "121",
+  "name": "卡兹克",
+  "title": "虚空掠夺者",
+  "alias": "Khazix",
+  "roles": [
+   "assassin"
+  ],
+  "keywords": [
+   "虚空掠夺者",
+   "螳螂",
+   "卡兹克",
+   "kzk",
+   "tl",
+   "xkldz",
+   "Khazix",
+   "xukonglueduozhe",
+   "tanglang",
+   "kazike"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Khazix.png"
+ },
+ {
+  "heroId": "122",
+  "name": "德莱厄斯",
+  "title": "诺克萨斯之手",
+  "alias": "Darius",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "诺克萨斯之手",
+   "德莱厄斯",
+   "诺手",
+   "Darius",
+   "nuokesasizhishou",
+   "delaiesi",
+   "nuoshou",
+   "nksszs",
+   "ns",
+   "dles"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Darius.png"
+ },
+ {
+  "heroId": "126",
+  "name": "杰斯",
+  "title": "未来守护者",
+  "alias": "Jayce",
+  "roles": [
+   "fighter",
+   "marksman"
+  ],
+  "keywords": [
+   "未来守护者",
+   "杰斯",
+   "Jayce",
+   "js",
+   "wlshz",
+   "weilaishouhuzhe",
+   "jiesi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Jayce.png"
+ },
+ {
+  "heroId": "127",
+  "name": "丽桑卓",
+  "title": "冰霜女巫",
+  "alias": "Lissandra",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "冰霜女巫",
+   "冰女",
+   "丽桑卓",
+   "Lissandra",
+   "bn",
+   "lsz",
+   "bsnw",
+   "bingshuangnvwu",
+   "bingnv",
+   "lisangzhuo"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Lissandra.png"
+ },
+ {
+  "heroId": "131",
+  "name": "黛安娜",
+  "title": "皎月女神",
+  "alias": "Diana",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "皎月女神",
+   "黛安娜",
+   "皎月",
+   "Diana",
+   "jiaoyuenvshen",
+   "daianna",
+   "jiaoyue",
+   "jy",
+   "dan",
+   "jyns"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Diana.png"
+ },
+ {
+  "heroId": "133",
+  "name": "奎因",
+  "title": "德玛西亚之翼",
+  "alias": "Quinn",
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "keywords": [
+   "德玛西亚之翼",
+   "奎因",
+   "鸟人",
+   "ky",
+   "dmxyzz",
+   "Quinn",
+   "nr",
+   "demaxiyazhiyi",
+   "kuiyin",
+   "niaoren"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Quinn.png"
+ },
+ {
+  "heroId": "134",
+  "name": "辛德拉",
+  "title": "暗黑元首",
+  "alias": "Syndra",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "暗黑元首",
+   "球女",
+   "辛德拉",
+   "qn",
+   "xdl",
+   "ahyy",
+   "Syndra",
+   "anheiyuanshou",
+   "qiunv",
+   "xindela"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Syndra.png"
+ },
+ {
+  "heroId": "136",
+  "name": "奥瑞利安·索尔",
+  "title": "铸星龙王",
+  "alias": "AurelionSol",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "铸星龙王",
+   "奥瑞利安索尔",
+   "索尔",
+   "龙王",
+   "AurelionSol",
+   "zhuxinglongwang",
+   "aoruiliansuoer",
+   "suoer",
+   "longwang",
+   "zxlw",
+   "lw",
+   "se",
+   "arlasr"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/AurelionSol.png"
+ },
+ {
+  "heroId": "141",
+  "name": "凯隐",
+  "title": "影流之镰",
+  "alias": "Kayn",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "影流之镰",
+   "凯隐",
+   "ky",
+   "ylzl",
+   "Kayn",
+   "yingliuzhilian",
+   "kaiyin"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Kayn.png"
+ },
+ {
+  "heroId": "142",
+  "name": "佐伊",
+  "title": "暮光星灵",
+  "alias": "Zoe",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "暮光星灵",
+   "佐伊",
+   "zy",
+   "mgxl",
+   "Zoe",
+   "muguangxingling",
+   "zuoyi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Zoe.png"
+ },
+ {
+  "heroId": "143",
+  "name": "婕拉",
+  "title": "荆棘之兴",
+  "alias": "Zyra",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "荆棘之兴",
+   "婕拉",
+   "jl",
+   "jjzx",
+   "Zyra",
+   "jingjizhixing",
+   "jiela"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Zyra.png"
+ },
+ {
+  "heroId": "145",
+  "name": "卡莎",
+  "title": "虚空之女",
+  "alias": "Kaisa",
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "keywords": [
+   "虚空之女",
+   "卡莎",
+   "ks",
+   "xkzn",
+   "Kaisa",
+   "xukongzhinv",
+   "kasha"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Kaisa.png"
+ },
+ {
+  "heroId": "147",
+  "name": "萨勒芬妮",
+  "title": "星籁歌姬",
+  "alias": "Seraphine",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "萨勒芬妮",
+   "星籁歌姬",
+   "Seraphine",
+   "saleifenni",
+   "xinglaigeji"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Seraphine.png"
+ },
+ {
+  "heroId": "150",
+  "name": "纳尔",
+  "title": "迷失之牙",
+  "alias": "Gnar",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "迷失之牙",
+   "纳尔",
+   "Gnar",
+   "ne",
+   "mszy",
+   "mishizhiya",
+   "naer"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Gnar.png"
+ },
+ {
+  "heroId": "154",
+  "name": "扎克",
+  "title": "生化魔人",
+  "alias": "Zac",
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "keywords": [
+   "生化魔人",
+   "扎克",
+   "Zac",
+   "shenghuamoren",
+   "zhake",
+   "zk",
+   "shmr"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Zac.png"
+ },
+ {
+  "heroId": "157",
+  "name": "亚索",
+  "title": "疾风剑豪",
+  "alias": "Yasuo",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "疾风剑豪",
+   "剑豪",
+   "亚索",
+   "Yasuo",
+   "ys",
+   "jh",
+   "jfjh",
+   "jifengjianhao",
+   "jianhao",
+   "yasuo"
+  ],
+  "nicknames": [
+   "托儿索",
+   "快乐风男",
+   "哈撒给"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Yasuo.png"
+ },
+ {
+  "heroId": "161",
+  "name": "维克兹",
+  "title": "虚空之眼",
+  "alias": "Velkoz",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "虚空之眼",
+   "大眼",
+   "维克兹",
+   "wkz",
+   "dy",
+   "xkzy",
+   "Velkoz",
+   "xukongzhiyan",
+   "dayan",
+   "weikezi"
+  ],
+  "nicknames": [
+   "大眼睛"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Velkoz.png"
+ },
+ {
+  "heroId": "163",
+  "name": "塔莉垭",
+  "title": "岩雀",
+  "alias": "Taliyah",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "岩雀",
+   "小鸟",
+   "塔莉垭",
+   "tly",
+   "xn",
+   "yq",
+   "Taliyah",
+   "yanque",
+   "xiaoniao",
+   "taliya"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Taliyah.png"
+ },
+ {
+  "heroId": "164",
+  "name": "卡蜜尔",
+  "title": "青钢影",
+  "alias": "Camille",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "青钢影",
+   "卡蜜尔",
+   "卡密尔",
+   "Camille",
+   "腿女",
+   "qinggangying",
+   "kamier",
+   "kamier",
+   "tuinv",
+   "qgy",
+   "kme",
+   "tn"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Camille.png"
+ },
+ {
+  "heroId": "166",
+  "name": "阿克尚",
+  "title": "影哨",
+  "alias": "Akshan",
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "keywords": [
+   "影哨",
+   "阿克尚",
+   "阿克",
+   "阿",
+   "yingshao",
+   "akeshang",
+   "ake",
+   "a"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Akshan.png"
+ },
+ {
+  "heroId": "200",
+  "name": "卑尔维斯",
+  "title": "虚空女皇",
+  "alias": "Belveth",
+  "roles": [
+   "fighter"
+  ],
+  "keywords": [
+   "虚空女皇",
+   "Belveth",
+   "卑尔维斯",
+   "xukongnvhuang",
+   "beierweisi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Belveth.png"
+ },
+ {
+  "heroId": "201",
+  "name": "布隆",
+  "title": "弗雷尔卓德之心",
+  "alias": "Braum",
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "keywords": [
+   "弗雷尔卓德之心",
+   "布隆",
+   "bl",
+   "Braum",
+   "flezdzx",
+   "fuleierzhuodezhixin",
+   "bulong"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Braum.png"
+ },
+ {
+  "heroId": "202",
+  "name": "烬",
+  "title": "戏命师",
+  "alias": "Jhin",
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "keywords": [
+   "戏命师",
+   "烬",
+   "Jhin",
+   "j",
+   "xms",
+   "ximingshi",
+   "jin"
+  ],
+  "nicknames": [
+   "红领巾"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Jhin.png"
+ },
+ {
+  "heroId": "203",
+  "name": "千珏",
+  "title": "永猎双子",
+  "alias": "Kindred",
+  "roles": [
+   "marksman"
+  ],
+  "keywords": [
+   "永猎双子",
+   "千珏",
+   "Kindred",
+   "qj",
+   "ylsz",
+   "yonglieshuangzi",
+   "qianjue"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Kindred.png"
+ },
+ {
+  "heroId": "221",
+  "name": "泽丽",
+  "title": "祖安花火",
+  "alias": "Zeri",
+  "roles": [
+   "marksman"
+  ],
+  "keywords": [
+   "祖安花火",
+   "泽丽",
+   "zeri",
+   "Zeri",
+   "zuanhuahuo",
+   "zeli"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Zeri.png"
+ },
+ {
+  "heroId": "222",
+  "name": "金克丝",
+  "title": "暴走萝莉",
+  "alias": "Jinx",
+  "roles": [
+   "marksman"
+  ],
+  "keywords": [
+   "暴走萝莉",
+   "萝莉",
+   "金克丝",
+   "Jinx",
+   "jks",
+   "ll",
+   "bzll",
+   "baozouluoli",
+   "luoli",
+   "jinkesi",
+   "金克丝"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Jinx.png"
+ },
+ {
+  "heroId": "223",
+  "name": "塔姆",
+  "title": "河流之王",
+  "alias": "TahmKench",
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "keywords": [
+   "河流之王",
+   "hama",
+   "塔姆",
+   "tm",
+   "hlzw",
+   "TahmKench",
+   "heliuzhiwang",
+   "tamu"
+  ],
+  "nicknames": [
+   "蛤蟆"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/TahmKench.png"
+ },
+ {
+  "heroId": "233",
+  "name": "贝蕾亚",
+  "title": "狂厄蔷薇",
+  "alias": "Briar",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "贝蕾亚",
+   "beileiya",
+   "狂",
+   "蔷薇"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Briar.png"
+ },
+ {
+  "heroId": "234",
+  "name": "佛耶戈",
+  "title": "破败之王",
+  "alias": "Viego",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "破败之王",
+   "佛耶戈",
+   "破败",
+   "佛",
+   "pobaizhiwang",
+   "fuyege",
+   "pobai",
+   "fu"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Viego.png"
+ },
+ {
+  "heroId": "235",
+  "name": "赛娜",
+  "title": "涤魂圣枪",
+  "alias": "Senna",
+  "roles": [
+   "support",
+   "marksman"
+  ],
+  "keywords": [
+   "涤魂圣枪",
+   "赛娜",
+   "奶枪",
+   "Senna",
+   "nq",
+   "sn",
+   "qhsq",
+   "dihunshengqiang",
+   "saina",
+   "naiqiang"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Senna.png"
+ },
+ {
+  "heroId": "236",
+  "name": "卢锡安",
+  "title": "圣枪游侠",
+  "alias": "Lucian",
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "keywords": [
+   "圣枪游侠",
+   "卢锡安",
+   "奥巴马",
+   "Lucian",
+   "abm",
+   "lxa",
+   "sqyx",
+   "shengqiangyouxia",
+   "luxian",
+   "aobama"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Lucian.png"
+ },
+ {
+  "heroId": "238",
+  "name": "劫",
+  "title": "影流之主",
+  "alias": "Zed",
+  "roles": [
+   "assassin"
+  ],
+  "keywords": [
+   "影流之主",
+   "劫",
+   "j",
+   "ylzz",
+   "Zed",
+   "yingliuzhizhu",
+   "jie"
+  ],
+  "nicknames": [
+   "儿童劫"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Zed.png"
+ },
+ {
+  "heroId": "240",
+  "name": "克烈",
+  "title": "暴怒骑士",
+  "alias": "Kled",
+  "roles": [
+   "fighter"
+  ],
+  "keywords": [
+   "暴怒骑士",
+   "克烈",
+   "kl",
+   "bnqs",
+   "baonuqishi",
+   "kelie"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Kled.png"
+ },
+ {
+  "heroId": "245",
+  "name": "艾克",
+  "title": "时间刺客",
+  "alias": "Ekko",
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "keywords": [
+   "时间刺客",
+   "艾克",
+   "Ekko",
+   "shijiancike",
+   "aike",
+   "ak",
+   "sjck"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Ekko.png"
+ },
+ {
+  "heroId": "246",
+  "name": "奇亚娜",
+  "title": "元素女皇",
+  "alias": "Qiyana",
+  "roles": [
+   "assassin"
+  ],
+  "keywords": [
+   "元素女皇",
+   "奇亚娜",
+   "qyn",
+   "ysnh",
+   "Qiyana",
+   "yuansunvhuang",
+   "qiyana"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Qiyana.png"
+ },
+ {
+  "heroId": "254",
+  "name": "蔚",
+  "title": "皮城执法官",
+  "alias": "Vi",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "皮城执法官",
+   "拳女",
+   "蔚",
+   "v",
+   "qv",
+   "pczfg",
+   "Vi",
+   "pichengzhifaguan",
+   "quannv",
+   "wei"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Vi.png"
+ },
+ {
+  "heroId": "266",
+  "name": "亚托克斯",
+  "title": "暗裔剑魔",
+  "alias": "Aatrox",
+  "roles": [
+   "fighter"
+  ],
+  "keywords": [
+   "剑魔",
+   "亚托克斯",
+   "暗裔剑魔",
+   "jianmo",
+   "yatuokesi",
+   "anyijianmo",
+   "Aatrox",
+   "jm",
+   "ayjm",
+   "ytks"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Aatrox.png"
+ },
+ {
+  "heroId": "267",
+  "name": "娜美",
+  "title": "唤潮鲛姬",
+  "alias": "Nami",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "唤潮鲛姬",
+   "鲛姬",
+   "娜美",
+   "nm",
+   "jj",
+   "hcjj",
+   "Nami",
+   "huanchaojiaoji",
+   "jiaoji",
+   "namei"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Nami.png"
+ },
+ {
+  "heroId": "268",
+  "name": "阿兹尔",
+  "title": "沙漠皇帝",
+  "alias": "Azir",
+  "roles": [
+   "mage",
+   "marksman"
+  ],
+  "keywords": [
+   "沙漠皇帝",
+   "阿兹尔",
+   "沙皇",
+   "Azir",
+   "shamohuangdi",
+   "azier",
+   "shahuang",
+   "smhd",
+   "aze",
+   "sh"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Azir.png"
+ },
+ {
+  "heroId": "350",
+  "name": "悠米",
+  "title": "魔法猫咪",
+  "alias": "Yuumi",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "魔法猫咪",
+   "猫",
+   "猫咪",
+   "悠米",
+   "cat",
+   "m",
+   "mm",
+   "mfmm",
+   "ym",
+   "Yuumi",
+   "mofamaomi",
+   "mao",
+   "maomi",
+   "youmi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Yuumi.png"
+ },
+ {
+  "heroId": "360",
+  "name": "莎弥拉",
+  "title": "沙漠玫瑰",
+  "alias": "Samira",
+  "roles": [
+   "marksman",
+   "assassin"
+  ],
+  "keywords": [
+   "莎弥拉",
+   "沙漠玫瑰",
+   "Samira",
+   "sml",
+   "smmg",
+   "shamila",
+   "shamomeigui"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Samira.png"
+ },
+ {
+  "heroId": "412",
+  "name": "锤石",
+  "title": "魂锁典狱长",
+  "alias": "Thresh",
+  "roles": [
+   "support",
+   "tank"
+  ],
+  "keywords": [
+   "魂锁典狱长",
+   "锤石",
+   "Thresh",
+   "cs",
+   "hsdyz",
+   "hunsuodianyuzhang",
+   "chuishi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Thresh.png"
+ },
+ {
+  "heroId": "420",
+  "name": "俄洛伊",
+  "title": "海兽祭司",
+  "alias": "Illaoi",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "海兽祭司",
+   "俄洛伊",
+   "触手妈",
+   "Illaoi",
+   "csm",
+   "ely",
+   "hsjs",
+   "haishoujisi",
+   "eluoyi",
+   "chushouma"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Illaoi.png"
+ },
+ {
+  "heroId": "421",
+  "name": "雷克塞",
+  "title": "虚空遁地兽",
+  "alias": "RekSai",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "虚空遁地兽",
+   "挖掘机",
+   "雷克赛",
+   "雷克塞",
+   "lks",
+   "wjj",
+   "xkdds",
+   "RekSai",
+   "xukongdundishou",
+   "wajueji",
+   "leikesai",
+   "leikesai"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/RekSai.png"
+ },
+ {
+  "heroId": "427",
+  "name": "艾翁",
+  "title": "翠神",
+  "alias": "Ivern",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "翠神",
+   "艾翁",
+   "小菊",
+   "Ivern",
+   "xj",
+   "cs",
+   "aw",
+   "cuishen",
+   "aiweng",
+   "xiaoju"
+  ],
+  "nicknames": [
+   "坤坤",
+   "CXK"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Ivern.png"
+ },
+ {
+  "heroId": "429",
+  "name": "卡莉丝塔",
+  "title": "复仇之矛",
+  "alias": "Kalista",
+  "roles": [
+   "marksman"
+  ],
+  "keywords": [
+   "复仇之矛",
+   "卡莉丝塔",
+   "Kalista",
+   "fczm",
+   "klst",
+   "fuchouzhimao",
+   "kalisita"
+  ],
+  "nicknames": [
+   "滑板鞋"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Kalista.png"
+ },
+ {
+  "heroId": "432",
+  "name": "巴德",
+  "title": "星界游神",
+  "alias": "Bard",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "星界游神",
+   "巴德",
+   "Bard",
+   "xingjieyoushen",
+   "bade",
+   "xjys",
+   "bd"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Bard.png"
+ },
+ {
+  "heroId": "497",
+  "name": "洛",
+  "title": "幻翎",
+  "alias": "Rakan",
+  "roles": [
+   "support"
+  ],
+  "keywords": [
+   "幻翎",
+   "洛",
+   "l",
+   "hl",
+   "Rakan",
+   "huanling",
+   "luo"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Rakan.png"
+ },
+ {
+  "heroId": "498",
+  "name": "霞",
+  "title": "逆羽",
+  "alias": "Xayah",
+  "roles": [
+   "marksman"
+  ],
+  "keywords": [
+   "逆羽",
+   "霞",
+   "x",
+   "ny",
+   "Xayah",
+   "niyu",
+   "xia"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Xayah.png"
+ },
+ {
+  "heroId": "516",
+  "name": "奥恩",
+  "title": "山隐之焰",
+  "alias": "Ornn",
+  "roles": [
+   "tank"
+  ],
+  "keywords": [
+   "山隐之焰",
+   "奥恩",
+   "Ornn",
+   "an",
+   "syzy",
+   "shanyinzhiyan",
+   "aoen"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Ornn.png"
+ },
+ {
+  "heroId": "517",
+  "name": "塞拉斯",
+  "title": "解脱者",
+  "alias": "Sylas",
+  "roles": [
+   "mage",
+   "assassin"
+  ],
+  "keywords": [
+   "解脱者",
+   "塞拉斯",
+   "sls",
+   "suannan",
+   "sn",
+   "jtz",
+   "Sylas",
+   "jietuozhe",
+   "sailasi"
+  ],
+  "nicknames": [
+   "蒜男"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Sylas.png"
+ },
+ {
+  "heroId": "518",
+  "name": "妮蔻",
+  "title": "万花通灵",
+  "alias": "Neeko",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "万花通灵",
+   "妮蔻",
+   "neeko",
+   "nk",
+   "whtl",
+   "wanhuatongling",
+   "nikou"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Neeko.png"
+ },
+ {
+  "heroId": "523",
+  "name": "厄斐琉斯",
+  "title": "残月之肃",
+  "alias": "Aphelios",
+  "roles": [
+   "marksman"
+  ],
+  "keywords": [
+   "残月之肃",
+   "厄斐琉斯",
+   "Aphelios",
+   "efls",
+   "cyzs",
+   "canyuezhisu",
+   "efeiliusi"
+  ],
+  "nicknames": [
+   "无E烦",
+   "月男"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Aphelios.png"
+ },
+ {
+  "heroId": "526",
+  "name": "芮尔",
+  "title": "镕铁少女",
+  "alias": "Rell",
+  "roles": [
+   "tank",
+   "support"
+  ],
+  "keywords": [
+   "镕铁少女",
+   "芮尔",
+   "镕铁",
+   "rongtieshaonv",
+   "ruier",
+   "rongtie"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Rell.png"
+ },
+ {
+  "heroId": "555",
+  "name": "派克",
+  "title": "血港鬼影",
+  "alias": "Pyke",
+  "roles": [
+   "support",
+   "assassin"
+  ],
+  "keywords": [
+   "血港鬼影",
+   "派克",
+   "pk",
+   "xggy",
+   "Pyke",
+   "xuegangguiying",
+   "paike"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Pyke.png"
+ },
+ {
+  "heroId": "711",
+  "name": "薇古丝",
+  "title": "愁云使者",
+  "alias": "Vex",
+  "roles": [
+   "mage"
+  ],
+  "keywords": [
+   "薇古丝",
+   "愁云使者",
+   "熬夜波比",
+   "weigusi",
+   "chouyunshizhe",
+   "aoyebobi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Vex.png"
+ },
+ {
+  "heroId": "777",
+  "name": "永恩",
+  "title": "封魔剑魂",
+  "alias": "Yone",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "永恩",
+   "封魔剑魂",
+   "ye",
+   "fmjh",
+   "Yone",
+   "yongen",
+   "fengmojianhun"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Yone.png"
+ },
+ {
+  "heroId": "799",
+  "name": "安蓓萨",
+  "title": "铁血狼母",
+  "alias": "Ambessa",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "安蓓萨",
+   "铁血狼母",
+   "anbeisa",
+   "tiexuelangmu"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Ambessa.png"
+ },
+ {
+  "heroId": "800",
+  "name": "梅尔",
+  "title": "流光镜影",
+  "alias": "Mel",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "流光镜影",
+   "梅尔",
+   "liuguangjingying",
+   "meier"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Mel.png"
+ },
+ {
+  "heroId": "804",
+  "name": "芸阿娜",
+  "title": "不破之誓",
+  "alias": "Yunara",
+  "roles": [
+   "marksman"
+  ],
+  "keywords": [
+   "芸阿娜",
+   "不破之誓",
+   "yunana",
+   "bupozhishi"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Yunara.png"
+ },
+ {
+  "heroId": "805",
+  "name": "洛克",
+  "title": "灰烬驱魔人",
+  "alias": "Locke",
+  "roles": [
+   "assassin",
+   "mage"
+  ],
+  "keywords": [
+   "灰烬驱魔人",
+   "洛克",
+   "huijinqumoren",
+   "luoke"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Locke.png"
+ },
+ {
+  "heroId": "875",
+  "name": "瑟提",
+  "title": "腕豪",
+  "alias": "Sett",
+  "roles": [
+   "fighter",
+   "tank"
+  ],
+  "keywords": [
+   "腕豪",
+   "瑟提",
+   "jinfu",
+   "jf",
+   "Sett",
+   "st",
+   "wh",
+   "wanhao",
+   "seti"
+  ],
+  "nicknames": [
+   "劲夫"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Sett.png"
+ },
+ {
+  "heroId": "876",
+  "name": "莉莉娅",
+  "title": "含羞蓓蕾",
+  "alias": "Lillia",
+  "roles": [
+   "fighter",
+   "mage"
+  ],
+  "keywords": [
+   "含羞蓓蕾",
+   "莉莉娅",
+   "小鹿",
+   "lly",
+   "hxbl",
+   "Lillia",
+   "hanxiubeilei",
+   "liliya",
+   "xiaolu"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Lillia.png"
+ },
+ {
+  "heroId": "887",
+  "name": "格温",
+  "title": "灵罗娃娃",
+  "alias": "Gwen",
+  "roles": [
+   "fighter"
+  ],
+  "keywords": [
+   "灵罗娃娃",
+   "格温",
+   "灵",
+   "娃wa",
+   "gw",
+   "Gw",
+   "lingluowawa",
+   "gewen",
+   "ling",
+   "wa"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Gwen.png"
+ },
+ {
+  "heroId": "888",
+  "name": "烈娜塔 · 戈拉斯克",
+  "title": "炼金男爵",
+  "alias": "Renata",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "烈娜塔",
+   "烈娜塔戈拉斯克",
+   "Renata",
+   "renata",
+   "炼金男爵",
+   "lienata",
+   "lienatagelasike",
+   "lianjinnanjue"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Renata.png"
+ },
+ {
+  "heroId": "893",
+  "name": "阿萝拉",
+  "title": "双界灵兔",
+  "alias": "Aurora",
+  "roles": [
+   "mage",
+   "assassin"
+  ],
+  "keywords": [
+   "阿萝拉",
+   "双界灵兔",
+   "aluola",
+   "shuangjielingtu"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Aurora.png"
+ },
+ {
+  "heroId": "895",
+  "name": "尼菈",
+  "title": "不羁之悦",
+  "alias": "Nilah",
+  "roles": [
+   "fighter",
+   "assassin"
+  ],
+  "keywords": [
+   "尼菈",
+   "不羁之悦",
+   "Nilah",
+   "nila",
+   "bujizhiyue"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Nilah.png"
+ },
+ {
+  "heroId": "897",
+  "name": "奎桑提",
+  "title": "纳祖芒荣耀",
+  "alias": "KSante",
+  "roles": [
+   "tank",
+   "fighter"
+  ],
+  "keywords": [
+   "奎桑提",
+   "纳祖芒荣耀",
+   "kuisangti",
+   "nazumangrongyao"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/KSante.png"
+ },
+ {
+  "heroId": "901",
+  "name": "斯莫德",
+  "title": "炽炎雏龙",
+  "alias": "Smolder",
+  "roles": [
+   "marksman",
+   "mage"
+  ],
+  "keywords": [
+   "炽炎雏龙",
+   "斯莫德",
+   "chiyanchulong",
+   "simode"
+  ],
+  "nicknames": [
+   "小火龙"
+  ],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Smolder.png"
+ },
+ {
+  "heroId": "902",
+  "name": "米利欧",
+  "title": "明烛",
+  "alias": "Milio",
+  "roles": [
+   "support",
+   "mage"
+  ],
+  "keywords": [
+   "明烛",
+   "米利欧",
+   "mingzhu",
+   "miliou"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Milio.png"
+ },
+ {
+  "heroId": "904",
+  "name": "亚恒",
+  "title": "不落魔锋",
+  "alias": "Zaahen",
+  "roles": [
+   "fighter"
+  ],
+  "keywords": [
+   "亚恒",
+   "不落魔锋",
+   "yaheng",
+   "bulamofeng"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Zaahen.png"
+ },
+ {
+  "heroId": "910",
+  "name": "彗",
+  "title": "异画师",
+  "alias": "Hwei",
+  "roles": [
+   "mage",
+   "support"
+  ],
+  "keywords": [
+   "异画师",
+   "彗",
+   "yihuashi",
+   "hui"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Hwei.png"
+ },
+ {
+  "heroId": "950",
+  "name": "纳亚菲利",
+  "title": "百裂冥犬",
+  "alias": "Naafiri",
+  "roles": [
+   "assassin",
+   "fighter"
+  ],
+  "keywords": [
+   "百裂冥犬",
+   "纳亚菲利",
+   "bailiemingquan",
+   "nayafeili"
+  ],
+  "nicknames": [],
+  "avatar": "https://game.gtimg.cn/images/lol/act/img/champion/Naafiri.png"
+ }
+]

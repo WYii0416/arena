@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>斗魂竞技场 · 强化符文榜</title>
+<style>
+:root{
+  --bg:#f7f8fa; --card:#fff; --text:#1c1f24; --sub:#5a6270; --faint:#6b7280;
+  --line:#e5e7eb; --accent:#2f6fed; --accent-soft:#eaf1fe;
+  --r-silver:#64748b; --r-gold:#b45309; --r-prism:#7c3aed;
+  --up:#c81e1e; --down:#047857;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.6;padding:28px 20px 60px}
+.wrap{max-width:960px;margin:0 auto}
+h1{font-size:20px;font-weight:500;margin-bottom:6px}
+.meta{font-size:13px;color:var(--sub);margin-bottom:16px}
+.meta b{font-weight:500;color:var(--text)}
+.nav{display:flex;gap:8px;margin-bottom:18px;font-size:13px}
+.nav a{color:var(--sub);text-decoration:none;padding:5px 12px;border-radius:8px;
+  border:1px solid var(--line);background:var(--card)}
+.nav a:hover{border-color:var(--accent);color:var(--accent)}
+.nav a.on{background:var(--accent);border-color:var(--accent);color:#fff}
+
+.search{margin-bottom:14px}
+.search input{width:100%;padding:12px 16px;font-size:15px;border:1px solid var(--line);
+  border-radius:10px;background:var(--card);outline:none;font-family:inherit}
+.search input:focus{border-color:var(--accent)}
+
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;margin-bottom:14px}
+.row{display:flex;align-items:flex-start;gap:12px;padding:7px 0}
+.row + .row{border-top:1px solid var(--line)}
+.row .lbl{font-size:13px;color:var(--sub);width:44px;flex-shrink:0;padding-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;flex:1}
+.chip{font-size:13px;padding:3px 12px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--sub);cursor:pointer;user-select:none;
+  font-family:inherit;line-height:1.5}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:500}
+.chip .n{opacity:.75;margin-left:4px;font-size:12px}
+.chip.on .n{opacity:.9}
+.chip.r-chip{display:inline-flex;align-items:center;gap:6px}
+.chip.r-chip .dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.chip.r-chip[data-rarity="0"] .dot{background:var(--r-silver)}
+.chip.r-chip[data-rarity="1"] .dot{background:var(--r-gold)}
+.chip.r-chip[data-rarity="2"] .dot{background:var(--r-prism)}
+.chip.r-chip[data-rarity="4"] .dot{background:var(--r-prism)}
+.chip.r-chip.on .dot{box-shadow:0 0 0 1.5px rgba(255,255,255,.9)}
+.chip.r-chip.on[data-rarity="0"]{background:var(--r-silver);border-color:var(--r-silver)}
+.chip.r-chip.on[data-rarity="1"]{background:var(--r-gold);border-color:var(--r-gold)}
+.chip.r-chip.on[data-rarity="2"],.chip.r-chip.on[data-rarity="4"]{background:var(--r-prism);border-color:var(--r-prism)}
+
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;
+  margin-bottom:10px;flex-wrap:wrap}
+.count{font-size:13px;color:var(--sub)}
+.count b{color:var(--text);font-weight:500}
+.sort{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--sub)}
+.sort select{font-family:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);
+  border-radius:8px;background:var(--card);color:var(--text);outline:none;cursor:pointer}
+.sort select:focus{border-color:var(--accent)}
+.reset{font-size:13px;color:var(--accent);background:none;border:none;cursor:pointer;
+  font-family:inherit;padding:0}
+.reset:hover{text-decoration:underline}
+
+.list{display:flex;flex-direction:column;gap:8px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:12px 16px;display:flex;align-items:flex-start;gap:14px}
+/* 符文图标是透明底彩色图，必须垫深色底才看得清 */
+.item img{width:44px;height:44px;border-radius:8px;flex-shrink:0;background:#111}
+.info{flex:1;min-width:0}
+.name{font-size:15px;font-weight:500;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.name .rk{font-size:12px;color:var(--faint);font-variant-numeric:tabular-nums}
+.rar{font-size:11px;padding:1px 7px;border-radius:4px;color:#fff;font-weight:500}
+.rar.r0{background:var(--r-silver)}.rar.r1{background:var(--r-gold)}
+.rar.r2,.rar.r4{background:var(--r-prism)}
+.desc{font-size:13px;color:var(--sub);margin-top:4px;white-space:pre-line}
+.desc.no-desc{color:var(--faint);font-style:italic}
+.right{text-align:right;flex-shrink:0;min-width:128px}
+.stat{font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}
+.stat b{color:var(--text);font-weight:500}
+.delta{font-size:12px;margin-top:2px;font-variant-numeric:tabular-nums}
+.delta.up{color:var(--up)}.delta.down{color:var(--down)}.delta.flat{color:var(--faint)}
+.empty{text-align:center;padding:48px 20px;color:var(--sub);font-size:14px;
+  background:var(--card);border:1px solid var(--line);border-radius:12px}
+.foot{margin-top:20px;font-size:12px;color:var(--faint);line-height:1.8}
+
+@media (max-width:640px){
+  body{padding:18px 12px 40px}
+  .item{flex-wrap:wrap;gap:10px}
+  .right{width:100%;text-align:left;display:flex;gap:14px;align-items:center;
+    border-top:1px solid var(--line);padding-top:8px;min-width:0}
+  .delta{margin-top:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>斗魂竞技场 · 强化符文榜</h1>
+  <div class="meta" id="meta">加载中…</div>
+
+  <div class="nav">
+    <a href="demo.html">英雄强度榜</a>
+    <a href="augments.html" class="on">强化符文榜</a>
+  </div>
+
+  <div class="search">
+    <input id="q" type="text" placeholder="搜索符文名称" autocomplete="off">
+  </div>
+
+  <div class="panel">
+    <div class="row">
+      <div class="lbl">榜单</div>
+      <div class="chips" id="boards"></div>
+    </div>
+    <div class="row">
+      <div class="lbl">稀有度</div>
+      <div class="chips" id="rarities"></div>
+    </div>
+  </div>
+
+  <div class="toolbar">
+    <div class="count" id="count"></div>
+    <div class="sort">
+      <span>排序</span>
+      <select id="sort">
+        <option value="winRate">胜率</option>
+        <option value="useRate">登场率</option>
+        <option value="winRank">胜率排名</option>
+      </select>
+      <button class="reset" id="reset" type="button">重置</button>
+    </div>
+  </div>
+
+  <div class="list" id="list"></div>
+  <div class="foot" id="foot"></div>
+</div>
+
+<script>
+let ALL = {};
+const BOARD_ORDER = ['综合', '白银', '黄金', '棱彩'];
+const RARITY_LABEL = { 0: '白银', 1: '黄金', 2: '棱彩', 4: '棱彩' };
+const RARITY_ORDER = [0, 1, 2];
+const state = { board: '综合', rarity: null, sort: 'winRate' };
+
+function sortVal(a, key){
+  if (key === 'winRate') return -a.winRate;
+  if (key === 'useRate') return -a.useRate;
+  if (key === 'winRank') return a.winRank;
+  return 0;
+}
+
+function deltaHtml(n){
+  if (!n) return '<div class="delta flat">排名持平</div>';
+  if (n > 0) return `<div class="delta up">▲ 上升 ${n}</div>`;
+  return `<div class="delta down">▼ 下降 ${-n}</div>`;
+}
+
+/* 文案来自官方静态资源，虽已在采集侧剥过标签，这里仍按纯文本插入 */
+function esc(s){
+  return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+}
+
+/* 左侧序号跟随当前排序键，否则按登场率排序时序号看起来是乱的 */
+function rankOf(a){
+  return state.sort === 'useRate' ? a.useRank : a.winRank;
+}
+
+function rankDeltaOf(a){
+  return state.sort === 'useRate' ? a.useRankDelta : a.winRankDelta;
+}
+
+function render(list){
+  const el = document.getElementById('list');
+  if (!list.length){
+    el.innerHTML = '<div class="empty">没有符合条件的符文，试试放宽筛选条件</div>';
+    return;
+  }
+  el.innerHTML = list.map(a => {
+    const r = a.rarity;
+    const rar = r === null || r === undefined
+      ? '' : `<span class="rar r${r}">${RARITY_LABEL[r] || '未知'}</span>`;
+    const desc = a.desc
+      ? `<div class="desc">${esc(a.desc)}</div>`
+      : '<div class="desc no-desc">该符文暂无国服说明（外服专属或静态表未收录）</div>';
+    return `<div class="item">
+      <img src="${esc(a.icon)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'">
+      <div class="info">
+        <div class="name"><span class="rk">#${rankOf(a)}</span>${esc(a.name)}${rar}</div>
+        ${desc}
+      </div>
+      <div class="right">
+        <div class="stat">胜率 <b>${a.winRate}%</b> · 登场 <b>${a.useRate}%</b></div>
+        ${deltaHtml(rankDeltaOf(a))}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function apply(){
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  let rows = ALL[state.board] || [];
+  if (state.rarity !== null){
+    rows = rows.filter(a => a.rarity === state.rarity);
+  }
+  if (q){
+    rows = rows.filter(a => a.name.toLowerCase().includes(q) || (a.apiName || '').toLowerCase().includes(q));
+  }
+  rows = rows.slice().sort((a, b) => sortVal(a, state.sort) - sortVal(b, state.sort));
+
+  const filtered = state.rarity !== null || q;
+  document.getElementById('count').innerHTML = filtered
+    ? `筛选出 <b>${rows.length}</b> 个符文`
+    : `${state.board}榜共 <b>${rows.length}</b> 个符文`;
+  render(rows);
+}
+
+function buildChips(){
+  const boards = BOARD_ORDER.filter(b => ALL[b]);
+  document.getElementById('boards').innerHTML = boards.map(b =>
+    `<button class="chip${state.board === b ? ' on' : ''}" data-board="${b}">${b}<span class="n">${ALL[b].length}</span></button>`
+  ).join('');
+  document.querySelectorAll('#boards .chip').forEach(el => el.onclick = () => {
+    // 换榜必须清空稀有度：棱彩榜里没有「黄金」，不清空会卡在 0 条且没有按钮可点回来
+    state.board = el.dataset.board; state.rarity = null; buildChips(); apply();
+  });
+
+  // 稀有度按当前榜单里实际出现的统计
+  const cnt = {};
+  (ALL[state.board] || []).forEach(a => { if (a.rarity !== null) cnt[a.rarity] = (cnt[a.rarity] || 0) + 1; });
+  const rs = RARITY_ORDER.filter(r => cnt[r]);
+  document.getElementById('rarities').innerHTML =
+    `<button class="chip${state.rarity === null ? ' on' : ''}" data-rarity="__all">全部</button>` +
+    rs.map(r => `<button class="chip r-chip${state.rarity === r ? ' on' : ''}" data-rarity="${r}">
+      <span class="dot"></span>${RARITY_LABEL[r]}<span class="n">${cnt[r]}</span></button>`).join('');
+  document.querySelectorAll('#rarities .chip').forEach(el => el.onclick = () => {
+    const v = el.dataset.rarity;
+    state.rarity = (v === '__all' || state.rarity === Number(v)) ? null : Number(v);
+    buildChips(); apply();
+  });
+}
+
+function init(d){
+  ALL = d.augments;
+  const total = (d.augments['综合'] || []).length + (d.meta.augmentOffline || 0);
+  document.getElementById('meta').innerHTML =
+    `国服数据 <b>${d.meta.cnDate}</b> · 综合榜原始 ${total} 个，` +
+    `已过滤 <b>${d.meta.augmentOffline || 0}</b> 个静态表查不到的已下线符文`;
+  document.getElementById('foot').innerHTML =
+    '数据来自腾讯英雄联盟官方排行榜接口。「胜率」为官方口径，' +
+    '「排名变化」相对上一统计周期。<br>符文说明来自官方静态资源，已去除富文本标记。';
+  buildChips();
+  apply();
+}
+
+document.getElementById('q').addEventListener('input', apply);
+document.getElementById('sort').addEventListener('change', e => { state.sort = e.target.value; apply(); });
+document.getElementById('reset').addEventListener('click', () => {
+  state.board = '综合'; state.rarity = null; state.sort = 'winRate';
+  document.getElementById('q').value = '';
+  document.getElementById('sort').value = 'winRate';
+  buildChips(); apply();
+});
+
+function boot(){
+  if (window.__ARENA_AUGMENTS__){ init(window.__ARENA_AUGMENTS__); return; }
+  document.getElementById('meta').textContent =
+    '数据未加载：同目录下的 data/augments.js 没找到。本页需要和 data/ 目录一起打开，' +
+    '不能只把 html 单独拷走。';
+}
+</script>
+<script src="data/augments.js"></script>
+<script>boot();</script>
+
+
+
+<!-- 打开页面时自动检查数据是否为当天，不是则让本机 serve.py 更新 -->
+<div id="updBar" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:9999;
+  background:#1c1f24;color:#fff;font:13px/1.5 system-ui,-apple-system,'Microsoft YaHei',sans-serif;
+  padding:10px 14px;text-align:center;box-shadow:0 -2px 10px rgba(0,0,0,.18)"></div>
+<script>
+(function(){
+  if(!window.fetch) return;
+  var KEY='arenaUpdDone';
+  var API=/^https?:/.test(location.protocol)?'':'http://127.0.0.1:8080';
+  var bar=document.getElementById('updBar');
+  var reloaded=sessionStorage.getItem(KEY)==='1';
+  function fmt(d){return d&&d.length===8?d.slice(0,4)+'-'+d.slice(4,6)+'-'+d.slice(6):(d||'无');}
+  function say(t){bar.style.display='block';bar.textContent=t;}
+  function hide(){bar.style.display='none';}
+  function get(u,opt){return fetch(API+u,opt).then(function(r){return r.json();});}
+
+  function watch(){
+    var n=0;
+    function tick(){
+      get('/api/status').then(function(s){
+        if(!s) return;
+        if(s.updating){
+          say('正在更新数据：'+(s.message||'…')+'（首次可能要好几分钟，别关页面）');
+        }else if(s.error){
+          say('数据更新失败：'+s.error+'　—　继续使用现有数据');
+          setTimeout(hide,12000);return;
+        }else if(!s.stale){
+          say('数据已更新，正在刷新…');
+          sessionStorage.setItem(KEY,'1');
+          setTimeout(function(){location.reload();},900);
+          return;
+        }else if(++n>90){
+          say('更新超时，继续使用现有数据');setTimeout(hide,8000);return;
+        }
+      }).catch(function(){});
+      setTimeout(tick,4000);
+    }
+    tick();
+  }
+
+  get('/api/status').then(function(s){
+    if(!s||!s.ok) return;
+    if(s.updating) return watch();
+    if(!s.stale) return;                     // 今天已经更新过了，直接用
+    if(reloaded){ say('今天已重试过，不再自动更新（当前数据 '+fmt(s.dataDate)+'）');
+                  setTimeout(hide,6000); return; }
+    say('今天还没更新过数据，正在更新…（当前数据 '+fmt(s.dataDate)+'）');
+    get('/api/update',{method:'POST'}).then(function(r){
+      if(r&&r.started) return watch();
+      say('未能更新：'+((r&&r.reason)||'服务未启动')+'　—　继续使用现有数据');
+      setTimeout(hide,10000);
+    }).catch(function(){ hide(); });
+  }).catch(function(){ /* 没起 serve.py，就当普通静态页用 */ });
+})();
+</script>
+
+</body>
+</html>

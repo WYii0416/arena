@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>斗魂竞技场数据</title>
+<style>
+  :root{
+    --bg:#0d1117; --card:#161b22; --line:#30363d;
+    --txt:#e6edf3; --dim:#8b949e; --acc:#f0b429;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{
+    margin:0;min-height:100vh;background:var(--bg);color:var(--txt);
+    font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+    display:flex;align-items:center;justify-content:center;padding:24px 16px;
+  }
+  .wrap{width:100%;max-width:420px}
+  h1{font-size:22px;margin:0 0 4px;letter-spacing:.5px}
+  .sub{color:var(--dim);font-size:13px;margin-bottom:22px}
+  a.card{
+    display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:16px 18px;margin-bottom:12px;transition:border-color .15s,transform .15s;
+  }
+  a.card:active{transform:scale(.985);border-color:var(--acc)}
+  .ico{font-size:24px;line-height:1;width:28px;text-align:center}
+  .t{font-size:16px;font-weight:600}
+  .d{font-size:12.5px;color:var(--dim);margin-top:2px}
+  .foot{color:var(--dim);font-size:12px;margin-top:20px;text-align:center;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>斗魂竞技场数据</h1>
+  <div class="sub">国服官方榜单 + 外服数据站</div>
+
+  <a class="card" href="mobile.html">
+    <div class="ico">📱</div>
+    <div><div class="t">手机版</div><div class="d">单页，用手机打开最合适</div></div>
+  </a>
+
+  <a class="card" href="demo.html">
+    <div class="ico">🖥️</div>
+    <div><div class="t">电脑版</div><div class="d">英雄榜 / 最佳拍档 / 符文</div></div>
+  </a>
+
+  <a class="card" href="detail.html">
+    <div class="ico">🧭</div>
+    <div><div class="t">英雄详情</div><div class="d">装备推荐 / 符文 / 技能顺序</div></div>
+  </a>
+
+  <a class="card" href="augments.html">
+    <div class="ico">✦</div>
+    <div><div class="t">符文排行</div><div class="d">综合 / 白银 / 黄金 / 棱彩</div></div>
+  </a>
+
+  <div class="foot">数据每天自动更新<br>打开即是当天最新</div>
+</div>
+<script>
+  // 手机直接进手机版，省一次点击
+  if (matchMedia("(max-width: 820px)").matches) location.replace("mobile.html");
+</script>
+</body>
+</html>
