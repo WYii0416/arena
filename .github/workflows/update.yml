@@ -1,0 +1,119 @@
+name: 更新斗魂竞技场数据
+# 每天在北京时间 07:00 / 13:00 / 19:00 各跑一次。
+# 国服数据一天只更新一次，跑三次是留冗余：哪次失败，下一次能补上。
+# 也可以在 GitHub 网页或手机 App 上手动点「Run workflow」立即跑。
+on:
+  schedule:
+    - cron: "0 23,5,11 * * *"   # UTC，对应北京时间 07:00 / 13:00 / 19:00
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      PYTHONIOENCODING: utf-8
+      PYTHONUNBUFFERED: "1"
+      LANG: C.UTF-8
+    steps:
+      - name: 拉取代码
+        uses: actions/checkout@v4
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 恢复上一次采集的原始数据
+        uses: actions/cache@v4
+        with:
+          path: 源码/data
+          key: arena-data-${{ github.run_id }}
+          restore-keys: |
+            arena-data-
+      - name: 首次运行铺底
+        run: |
+          if [ ! -f 源码/data/raw/cn_arena.json ]; then
+            echo "没有可用的原始数据，使用仓库内快照铺底"
+            rm -rf 源码/data
+            cp -r 源码/data_seed 源码/data
+          fi
+      - name: 采集（国服 + 外服 + OP.GG）
+        id: collect
+        continue-on-error: true
+        run: cd 源码 && python collect.py
+      - name: 采集失败则回退
+        run: |
+          cd 源码
+          if [ "${{ steps.collect.outcome }}" != "success" ]; then
+            echo "::warning::采集失败，用上一次的数据重建页面（数据会偏旧）"
+            rm -rf data
+            cp -r data_seed data
+          fi
+      - name: 清理过期的每日快照
+        run: |
+          ls -t 源码/data/raw/cn_arena_*.json 2>/dev/null | tail -n +4 | xargs -r rm -f
+          du -sh 源码/data
+      - name: 合并
+        run: cd 源码 && python merge.py
+      - name: 打包手机版
+        run: python build_mobile.py
+      - name: 校验产物
+        env:
+          COLLECT_OK: ${{ steps.collect.outcome }}
+        run: |
+          python - <<'PY'
+          import json, os, re, sys
+          page = "页面"
+          src = open(os.path.join(page, "data", "search_index.js"), encoding="utf-8").read()
+          data = json.loads(re.sub(r"^[^=]*=", "", src).rstrip().rstrip(";"))
+          meta, heroes = data.get("meta", {}), data.get("heroes", [])
+          ok = os.environ.get("COLLECT_OK") == "success"
+          print("数据日期:", meta.get("cnDate"), "/ 英雄数:", len(heroes), "/ 采集:", "成功" if ok else "失败")
+          if len(heroes) < 170:
+              sys.exit("英雄数异常，中止发布")
+          if not os.path.isfile(os.path.join(page, "mobile.html")):
+              sys.exit("mobile.html 未生成")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+              f.write("| 项 | 值 |\n|---|---|\n")
+              f.write("| 数据日期 | %s |\n" % meta.get("cnDate"))
+              f.write("| 采集结果 | %s |\n" % ("成功" if ok else "失败，已用旧数据"))
+              f.write("| 英雄数 | %d |\n" % len(heroes))
+          PY
+      - name: 准备发布目录
+        run: |
+          rm -rf site
+          mkdir -p site
+          cp -r 页面/. site/
+      - name: 配置 Pages
+        uses: actions/configure-pages@v5
+      - name: 上传产物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      # GitHub 对「60 天没有提交」的仓库会自动停用定时任务。
+      # 每天提交一次时间戳，保证这套定时任务长期有效。
+      - name: 保持仓库活跃
+        if: github.event.schedule == '0 23 * * *'
+        continue-on-error: true
+        run: |
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .last-run
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .last-run
+          git diff --cached --quiet || git commit -m "chore: 心跳 $(date -u +%F)"
+          git push
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 发布到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
