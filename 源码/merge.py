@@ -354,40 +354,69 @@ def build_hero_view(aug_meta, item_meta, cn_duos, catalog, opgg):
 
 # ---------------------------------------------------------------- 符文
 def build_augment_view(aug_meta):
-    """国服符文榜 + 官方元数据（图标、稀有度、说明）。"""
+    """国服符文榜 + 官方元数据（图标、稀有度、说明）。
+
+    稀有度一律以官方静态表 fighting_rune.js 为准，不照抄接口的分榜归类：
+    id 177「套娃」静态表标 rarity=2（棱彩），官方接口却把它放进黄金榜，
+    照抄榜名会出现「棱彩符文躺在黄金筛选里」的自相矛盾。
+    做法：综合榜按静态表标注；三档分榜只收静态表稀有度与本档一致的行，
+    再把综合榜里属于本档却漏掉的补进来，保证三档合计等于综合榜、不重不漏。
+    """
     cn = load("cn_arena.json")
-    out = {}
-    for label, rows in cn["runes"].items():
-        items, offline = [], 0
-        for r in rows:
+    runes = cn["runes"]
+
+    def row_of(r, rarity):
+        m = aug_meta.get(r["id"], {})
+        return {
+            "id": r["id"],
+            "name": m.get("name", ""),
+            "apiName": m.get("api_name", ""),
+            "icon": m.get("icon_large", ""),
+            "rarity": rarity,
+            "rarityCn": RARITY_CN.get(rarity, "未知"),
+            "desc": clean_desc(m.get("desc", "")),
+            "useRate": round(r["use_rate"] * 100, 2),
+            "useRank": r["use_rank"],
+            "useRankDelta": r["use_rank_delta"],
+            "winRate": round(r["win_rate"] * 100, 2),
+            "winRank": r["win_rank"],
+            "winRankDelta": r["win_rank_delta"],
+        }
+
+    def static_rarity(m):
+        return int(m["rarity"]) if m.get("rarity") is not None else None
+
+    # 综合榜 = 基座
+    base, offline = {}, 0
+    for r in runes.get("综合", []):
+        m = aug_meta.get(r["id"])
+        if not m:
+            offline += 1
+            continue  # 静态表查不到 = 已下线旧符文
+        base[r["id"]] = row_of(r, static_rarity(m))
+    if offline:
+        print(f"    [综合] 过滤 {offline} 条已下线符文")
+
+    out = {"综合": sorted(base.values(), key=lambda x: x["useRank"])}
+
+    for label in ("白银", "黄金", "棱彩"):
+        want = BOARD_RARITY[label]
+        got = {}
+        for r in runes.get(label, []):
             m = aug_meta.get(r["id"])
             if not m:
-                offline += 1
-                continue  # 静态表查不到 = 已下线旧符文
-            # 分榜页以「该符文出现在哪个榜单」为准：静态表把 id 177「套娃」
-            # 标成 rarity=2，但它确实出现在黄金榜里，照抄静态表会出现
-            # 「黄金榜里挂棱彩徽标」的自相矛盾。综合榜才回退到静态表。
-            board_r = BOARD_RARITY.get(label)
-            rarity = board_r if board_r is not None else (
-                int(m["rarity"]) if m.get("rarity") is not None else None)
-            items.append({
-                "id": r["id"],
-                "name": m.get("name", ""),
-                "apiName": m.get("api_name", ""),
-                "icon": m.get("icon_large", ""),
-                "rarity": rarity,
-                "rarityCn": RARITY_CN.get(rarity, "未知"),
-                "desc": clean_desc(m.get("desc", "")),
-                "useRate": round(r["use_rate"] * 100, 2),
-                "useRank": r["use_rank"],
-                "useRankDelta": r["use_rank_delta"],
-                "winRate": round(r["win_rate"] * 100, 2),
-                "winRank": r["win_rank"],
-                "winRankDelta": r["win_rank_delta"],
-            })
-        out[label] = items
-        if offline:
-            print(f"    [{label}] 过滤 {offline} 条已下线符文")
+                continue
+            if static_rarity(m) != want:
+                continue  # 接口分榜归类与官方元数据冲突，以元数据为准
+            got[r["id"]] = row_of(r, want)
+        added = 0
+        for rid, it in base.items():
+            if it["rarity"] == want and rid not in got:
+                got[rid] = it
+                added += 1
+        if added:
+            print(f"    [{label}] 按官方稀有度补入 {added} 条")
+        out[label] = sorted(got.values(), key=lambda x: x["useRank"])
     return out
 
 
