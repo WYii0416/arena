@@ -120,7 +120,7 @@ var RL={0:'白银',1:'黄金',2:'棱彩',4:'棱彩'};
 var SORTS=[['rank','官方排名'],['winRate','胜率'],['pickRate','登场率'],
            ['banRate','禁用率'],['top3','外服前三率']];
 var main=document.getElementById('main');
-var state={view:'list',q:'',sort:'rank',board:'综合',rarity:null};
+var state={view:'list',q:'',sort:'rank',board:'综合',rarity:null,dAugRar:null,_keepScroll:false};
 
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){
   return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
@@ -291,15 +291,27 @@ function renderDetail(id){
   }
 
   if(h.augments&&h.augments.length){
-    var augs=h.augments.slice().sort(function(a,b){return b.pickShare-a.pickShare;}).slice(0,12);
+    var allA=h.augments.slice().sort(function(a,b){return b.pickShare-a.pickShare;});
+    var cntA={};
+    allA.forEach(function(a){ cntA[a.rarity]=(cntA[a.rarity]||0)+1; });
+    var rsA=[2,1,0].filter(function(r){return cntA[r];});
+    var shownA=(state.dAugRar===null?allA:allA.filter(function(a){return a.rarity===state.dAugRar;})).slice(0,18);
     html+='<div class="sec"><h3>强化符文<span class="tag">外服</span></h3>'+
-      '<div class="note">按该英雄的出场占比排序，外服未提供符文胜率</div><div class="card">'+
-      augs.map(function(a){
+      '<div class="note">按该英雄的出场占比排序，外服未提供符文胜率</div>'+
+      '<div class="chips">'+
+        '<button data-ar="__all" class="'+(state.dAugRar===null?'on':'')+'">全部 '+allA.length+'</button>'+
+        rsA.map(function(r){
+          return '<button data-ar="'+r+'" class="'+(state.dAugRar===r?'on':'')+'">'+RL[r]+' '+cntA[r]+'</button>';
+        }).join('')+
+      '</div>'+
+      '<div class="card">'+
+      (shownA.length?shownA.map(function(a){
         return detailRow(a.icon,'sq',esc(a.name),
           '<span class="rar r'+a.rarity+'">'+(RL[a.rarity]||'未知')+'</span>'+
           (a.desc?' '+esc(String(a.desc).replace(/\s+/g,' ').slice(0,54)):''),
           pct(a.pickShare),'出场占比');
-      }).join('')+'</div></div>';
+      }).join(''):'<div class="empty">该稀有度下没有符文</div>')+
+      '</div></div>';
   }
 
   if(h.skill&&h.skill.order&&h.skill.order.length){
@@ -422,7 +434,16 @@ function renderBody(){
 
 function render(){
   var id=curHero();
-  if(id){ main.innerHTML=renderDetail(id); }
+  if(id){
+    main.innerHTML=renderDetail(id);
+    main.querySelectorAll('[data-ar]').forEach(function(el){
+      el.onclick=function(){
+        var v=el.dataset.ar;
+        state.dAugRar=(v==='__all'||state.dAugRar===+v)?null:+v;
+        state._keepScroll=true; render(); state._keepScroll=false;
+      };
+    });
+  }
   else {
     main.innerHTML='';
     renderBody();
@@ -430,7 +451,7 @@ function render(){
   document.querySelectorAll('#tabs button').forEach(function(b){
     b.classList.toggle('on', b.dataset.view===state.view);
   });
-  top();
+  if(!state._keepScroll) top();
 }
 
 document.getElementById('tabs').addEventListener('click',function(e){
